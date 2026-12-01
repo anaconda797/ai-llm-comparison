@@ -2490,6 +2490,42 @@ export const aiModels: AIModels = {
       }
     },
     {
+      "name": "azure_ai/gpt-6.2-astra",
+      "provider": "azure_ai",
+      "logo": "/logos/azure.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 922000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.000008",
+        "output_cost_per_token": "0.00004",
+        "litellm_provider": "azure_ai",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": true,
+        "supports_vision": true,
+        "source": "https://azure.microsoft.com/en-us/pricing/details/azure-openai/#pricing"
+      }
+    },
+    {
+      "name": "azure_ai/gpt-6.2-sol",
+      "provider": "azure_ai",
+      "logo": "/logos/azure.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 922000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.000002",
+        "output_cost_per_token": "0.00001",
+        "litellm_provider": "azure_ai",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": true,
+        "supports_vision": true,
+        "source": "https://azure.microsoft.com/en-us/pricing/details/azure-openai/#pricing"
+      }
+    },
+    {
       "name": "azure_ai/gpt-5.6-sol",
       "provider": "azure_ai",
       "logo": "/logos/azure.svg",
@@ -20130,8 +20166,8 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 922000,
         "max_output_tokens": 128000,
-        "input_cost_per_token": "0.000004",
-        "output_cost_per_token": "0.00002",
+        "input_cost_per_token": "0.000005",
+        "output_cost_per_token": "0.00003",
         "litellm_provider": "openai",
         "mode": "chat",
         "supports_function_calling": true,
@@ -20147,8 +20183,8 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 922000,
         "max_output_tokens": 128000,
-        "input_cost_per_token": "0.000004",
-        "output_cost_per_token": "0.00002",
+        "input_cost_per_token": "0.000005",
+        "output_cost_per_token": "0.00003",
         "litellm_provider": "openai",
         "mode": "chat",
         "supports_function_calling": true,
@@ -20237,8 +20273,8 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 922000,
         "max_output_tokens": 128000,
-        "input_cost_per_token": "0.000004",
-        "output_cost_per_token": "0.00002",
+        "input_cost_per_token": "0.000005",
+        "output_cost_per_token": "0.00003",
         "litellm_provider": "openai",
         "mode": "chat",
         "supports_function_calling": true,
@@ -43073,14 +43109,14 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 922000,
         "max_output_tokens": 128000,
-        "input_cost_per_token": "0.00000264",
-        "output_cost_per_token": "0.00001584",
+        "input_cost_per_token": "0.0000027",
+        "output_cost_per_token": "0.0000162",
         "litellm_provider": "bedrock_converse",
         "mode": "chat",
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": true,
-        "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/us-gov-west-1/index.json"
+        "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-56-terra.md"
       }
     },
     {
@@ -43127,14 +43163,14 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 922000,
         "max_output_tokens": 128000,
-        "input_cost_per_token": "0.000000264",
-        "output_cost_per_token": "0.000001584",
+        "input_cost_per_token": "0.00000027",
+        "output_cost_per_token": "0.00000162",
         "litellm_provider": "bedrock_converse",
         "mode": "chat",
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": true,
-        "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/us-gov-west-1/index.json"
+        "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-56-luna.md"
       }
     },
     {
@@ -43163,14 +43199,14 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 922000,
         "max_output_tokens": 128000,
-        "input_cost_per_token": "0.0000033",
-        "output_cost_per_token": "0.0000198",
+        "input_cost_per_token": "0.000003375",
+        "output_cost_per_token": "0.00002025",
         "litellm_provider": "bedrock_converse",
         "mode": "chat",
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": true,
-        "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/us-gov-west-1/index.json"
+        "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-54.md"
       }
     },
     {
@@ -48653,6 +48689,42 @@ export const aiModels: AIModels = {
       }
     },
     {
+      "name": "groq/meta-models/muse-spark-open",
+      "provider": "groq",
+      "logo": "/logos/groq.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 131072,
+        "max_output_tokens": 131072,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "groq",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": true,
+        "supports_vision": true,
+        "source": "https://console.groq.com/docs/model/meta-models/muse-spark-open"
+      }
+    },
+    {
+      "name": "groq/minimaxai/minimax-m2.7",
+      "provider": "groq",
+      "logo": "/logos/groq.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 196608,
+        "max_output_tokens": 131072,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "groq",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://console.groq.com/docs/model/minimaxai/minimax-m2.7"
+      }
+    },
+    {
       "name": "mistral/mistral-medium-3.5",
       "provider": "mistral",
       "logo": "/logos/mistral.svg",
@@ -49369,7 +49441,7 @@ export const aiModels: AIModels = {
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": false,
-        "source": "https://api.together.ai/v1/models"
+        "source": "https://www.together.ai/pricing"
       }
     },
     {
@@ -53973,6 +54045,24 @@ export const aiModels: AIModels = {
       }
     },
     {
+      "name": "aiand/deepseek-ai/deepseek-v4-pro-0813",
+      "provider": "aiand",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 384000,
+        "input_cost_per_token": "0.000001",
+        "output_cost_per_token": "0.0000025",
+        "litellm_provider": "aiand",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://api.aiand.com/v1/models"
+      }
+    },
+    {
       "name": "aiand/deepseek-ai/deepseek-v4.1-flash",
       "provider": "aiand",
       "logo": "/placeholder.svg?height=30&width=30",
@@ -54072,6 +54162,24 @@ export const aiModels: AIModels = {
         "max_output_tokens": 131072,
         "input_cost_per_token": "0.000003",
         "output_cost_per_token": "0.0000125",
+        "litellm_provider": "aiand",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://api.aiand.com/v1/models"
+      }
+    },
+    {
+      "name": "aiand/moonshotai/kimi-k3.1-pro",
+      "provider": "aiand",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 131072,
+        "input_cost_per_token": "0.000002",
+        "output_cost_per_token": "0.00001",
         "litellm_provider": "aiand",
         "mode": "chat",
         "supports_function_calling": true,
@@ -57250,8 +57358,8 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 1048576,
         "max_output_tokens": 1048576,
-        "input_cost_per_token": "0.000002",
-        "output_cost_per_token": "0.00001",
+        "input_cost_per_token": "0.000004",
+        "output_cost_per_token": "0.00002",
         "litellm_provider": "gemini",
         "mode": "chat",
         "supports_function_calling": true,
@@ -57268,8 +57376,8 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 1048576,
         "max_output_tokens": 1048576,
-        "input_cost_per_token": "0.000002",
-        "output_cost_per_token": "0.00001",
+        "input_cost_per_token": "0.000004",
+        "output_cost_per_token": "0.00002",
         "litellm_provider": "vertex_ai",
         "mode": "chat",
         "supports_function_calling": true,
@@ -57844,8 +57952,8 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 1048576,
         "max_output_tokens": 65536,
-        "input_cost_per_token": "0.000002",
-        "output_cost_per_token": "0.00001",
+        "input_cost_per_token": "0.000004",
+        "output_cost_per_token": "0.00002",
         "litellm_provider": "opencode_go",
         "mode": "chat",
         "supports_function_calling": true,
@@ -60721,6 +60829,24 @@ export const aiModels: AIModels = {
         "supports_parallel_function_calling": false,
         "supports_vision": true,
         "source": "https://tokenfactory.nebius.com/api/public/models_info"
+      }
+    },
+    {
+      "name": "nebius/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+      "provider": "nebius",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.0000006",
+        "output_cost_per_token": "0.0000024",
+        "litellm_provider": "nebius",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://tokenfactory.nebius.com/models/catalog/image2text/deepseek-ai%2FDeepSeek-V4.1-Flash-1017-fast"
       }
     },
     {
@@ -65447,8 +65573,8 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 1048576,
         "max_output_tokens": 1048576,
-        "input_cost_per_token": "0.000002",
-        "output_cost_per_token": "0.00001",
+        "input_cost_per_token": "0.000004",
+        "output_cost_per_token": "0.00002",
         "litellm_provider": "gemini",
         "mode": "chat",
         "supports_function_calling": true,
@@ -65465,8 +65591,8 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 1048576,
         "max_output_tokens": 1048576,
-        "input_cost_per_token": "0.000002",
-        "output_cost_per_token": "0.00001",
+        "input_cost_per_token": "0.000004",
+        "output_cost_per_token": "0.00002",
         "litellm_provider": "vertex_ai",
         "mode": "chat",
         "supports_function_calling": true,
@@ -65501,8 +65627,8 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 200000,
         "max_output_tokens": 65536,
-        "input_cost_per_token": "0.000002",
-        "output_cost_per_token": "0.00001",
+        "input_cost_per_token": "0.000004",
+        "output_cost_per_token": "0.00002",
         "litellm_provider": "github_copilot",
         "mode": "chat",
         "supports_function_calling": true,
@@ -66311,8 +66437,8 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 1048576,
         "max_output_tokens": 65535,
-        "input_cost_per_token": "0.000002",
-        "output_cost_per_token": "0.00001",
+        "input_cost_per_token": "0.000004",
+        "output_cost_per_token": "0.00002",
         "litellm_provider": "replicate",
         "mode": "chat",
         "supports_function_calling": false,
@@ -66967,6 +67093,24 @@ export const aiModels: AIModels = {
         "supports_parallel_function_calling": false,
         "supports_vision": true,
         "source": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'"
+      }
+    },
+    {
+      "name": "azure_ai/MAI-Code-2-Flash",
+      "provider": "azure_ai",
+      "logo": "/logos/azure.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000005",
+        "output_cost_per_token": "0.00000025",
+        "litellm_provider": "azure_ai",
+        "mode": "chat",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20'MAI%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'"
       }
     },
     {
@@ -80540,6 +80684,24 @@ export const aiModels: AIModels = {
         "supports_vision": true,
         "source": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models"
       }
+    },
+    {
+      "name": "fireworks_ai/accounts/fireworks/models/inkling-2-mini",
+      "provider": "fireworks_ai",
+      "logo": "/logos/fireworks ai.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1040000,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000015",
+        "output_cost_per_token": "0.0000005",
+        "litellm_provider": "fireworks_ai",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://api.fireworks.ai/v1/serverless/models?format=nested"
+      }
     }
   ],
   "embedding": [
@@ -82738,7 +82900,8 @@ export const aiModels: AIModels = {
         "mode": "embedding",
         "supports_function_calling": false,
         "supports_parallel_function_calling": false,
-        "supports_vision": false
+        "supports_vision": false,
+        "source": "https://docs.voyageai.com/docs/pricing"
       }
     },
     {
@@ -82790,7 +82953,8 @@ export const aiModels: AIModels = {
         "mode": "embedding",
         "supports_function_calling": false,
         "supports_parallel_function_calling": false,
-        "supports_vision": false
+        "supports_vision": false,
+        "source": "https://docs.voyageai.com/docs/pricing"
       }
     },
     {
@@ -83973,6 +84137,42 @@ export const aiModels: AIModels = {
         "supports_parallel_function_calling": false,
         "supports_vision": true,
         "source": "https://azure.microsoft.com/en-us/pricing/details/cognitive-services/openai-service/"
+      }
+    },
+    {
+      "name": "azure_ai/gpt-image-2.5-flare",
+      "provider": "azure_ai",
+      "logo": "/logos/azure.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.000005",
+        "output_cost_per_token": null,
+        "litellm_provider": "azure_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://azure.microsoft.com/en-us/pricing/details/azure-openai/#pricing"
+      }
+    },
+    {
+      "name": "azure_ai/gpt-image-2.5-sunburst",
+      "provider": "azure_ai",
+      "logo": "/logos/azure.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.000005",
+        "output_cost_per_token": null,
+        "litellm_provider": "azure_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://azure.microsoft.com/en-us/pricing/details/azure-openai/#pricing"
       }
     },
     {
@@ -102221,6 +102421,42 @@ export const aiModels: AIModels = {
       }
     },
     {
+      "name": "azure_ai/MAI-Image-2.7",
+      "provider": "azure_ai",
+      "logo": "/logos/azure.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.000005",
+        "output_cost_per_token": null,
+        "litellm_provider": "azure_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20'MAI%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'"
+      }
+    },
+    {
+      "name": "azure_ai/MAI-Image-2.7-Flash",
+      "provider": "azure_ai",
+      "logo": "/logos/azure.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000175",
+        "output_cost_per_token": null,
+        "litellm_provider": "azure_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20'MAI%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'"
+      }
+    },
+    {
       "name": "fal_ai/kling/v4/text-to-image",
       "provider": "fal_ai",
       "logo": "/placeholder.svg?height=30&width=30",
@@ -104216,6 +104452,24 @@ export const aiModels: AIModels = {
         "supports_parallel_function_calling": false,
         "supports_vision": false,
         "source": "https://developers.openai.com/api/docs/pricing"
+      }
+    },
+    {
+      "name": "openai/Qwen/Qwen3-ASR-1.7B",
+      "provider": "openai",
+      "logo": "/logos/openai.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "openai",
+        "mode": "audio_transcription",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://huggingface.co/Qwen/Qwen3-ASR-1.7B#using-openai-sdk"
       }
     },
     {
