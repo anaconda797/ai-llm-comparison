@@ -8611,7 +8611,7 @@ export const aiModels: AIModels = {
       "logo": "/logos/amazon.svg",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 8000,
+        "max_input_tokens": 8192,
         "max_output_tokens": 8192,
         "input_cost_per_token": "0.00000265",
         "output_cost_per_token": "0.0000035",
@@ -8629,7 +8629,7 @@ export const aiModels: AIModels = {
       "logo": "/logos/amazon.svg",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 8000,
+        "max_input_tokens": 8192,
         "max_output_tokens": 8192,
         "input_cost_per_token": "0.0000003",
         "output_cost_per_token": "0.0000006",
@@ -13620,8 +13620,8 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 922000,
         "max_output_tokens": 128000,
-        "input_cost_per_token": "0.00000400001",
-        "output_cost_per_token": "0.00001999998",
+        "input_cost_per_token": "0.00000500003",
+        "output_cost_per_token": "0.00002999997",
         "litellm_provider": "databricks",
         "mode": "chat",
         "supports_function_calling": true,
@@ -19443,7 +19443,8 @@ export const aiModels: AIModels = {
         "mode": "chat",
         "supports_function_calling": false,
         "supports_parallel_function_calling": false,
-        "supports_vision": false
+        "supports_vision": false,
+        "source": "https://developers.openai.com/api/docs/deprecations"
       }
     },
     {
@@ -20477,7 +20478,8 @@ export const aiModels: AIModels = {
         "mode": "chat",
         "supports_function_calling": false,
         "supports_parallel_function_calling": false,
-        "supports_vision": true
+        "supports_vision": true,
+        "source": "https://developers.openai.com/api/docs/deprecations"
       }
     },
     {
@@ -21006,8 +21008,8 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 131072,
         "max_output_tokens": 65536,
-        "input_cost_per_token": "0.00000015",
-        "output_cost_per_token": "0.0000006",
+        "input_cost_per_token": "0.00000033",
+        "output_cost_per_token": "0.00000071",
         "litellm_provider": "groq",
         "mode": "chat",
         "supports_function_calling": true,
@@ -24037,7 +24039,7 @@ export const aiModels: AIModels = {
         "max_input_tokens": 32768,
         "max_output_tokens": 32768,
         "input_cost_per_token": "0.0000001",
-        "output_cost_per_token": "0.0000004",
+        "output_cost_per_token": "0.0000003",
         "litellm_provider": "mistral",
         "mode": "chat",
         "supports_function_calling": true,
@@ -24055,7 +24057,7 @@ export const aiModels: AIModels = {
         "max_input_tokens": 32768,
         "max_output_tokens": 32768,
         "input_cost_per_token": "0.0000001",
-        "output_cost_per_token": "0.0000004",
+        "output_cost_per_token": "0.0000003",
         "litellm_provider": "mistral",
         "mode": "chat",
         "supports_function_calling": true,
@@ -24162,6 +24164,24 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 1048576,
         "max_output_tokens": 131072,
+        "input_cost_per_token": "0.0000014",
+        "output_cost_per_token": "0.0000044",
+        "litellm_provider": "mistral",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://docs.mistral.ai/models/zai-glm-5-3"
+      }
+    },
+    {
+      "name": "mistral/glm-5-latest",
+      "provider": "mistral",
+      "logo": "/logos/mistral.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
         "input_cost_per_token": "0.0000014",
         "output_cost_per_token": "0.0000044",
         "litellm_provider": "mistral",
@@ -28544,7 +28564,7 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 256000,
         "max_output_tokens": 8000,
-        "input_cost_per_token": "0.00000015",
+        "input_cost_per_token": "0.00000014",
         "output_cost_per_token": "0.0000012",
         "litellm_provider": "bedrock_converse",
         "mode": "chat",
@@ -29787,15 +29807,15 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": null,
-        "max_output_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 65536,
         "input_cost_per_token": null,
         "output_cost_per_token": null,
         "litellm_provider": "nvidia_nim",
         "mode": "chat",
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
-        "supports_vision": false,
+        "supports_vision": true,
         "source": "https://build.nvidia.com/minimaxai/minimax-m3.1-flash.md"
       }
     },
@@ -31543,7 +31563,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 1048576,
+        "max_input_tokens": 1000000,
         "max_output_tokens": 1048576,
         "input_cost_per_token": "0.0000003",
         "output_cost_per_token": "0.0000012",
@@ -31552,7 +31572,7 @@ export const aiModels: AIModels = {
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": false,
-        "source": "https://api.together.ai/v1/models"
+        "source": "https://docs.together.ai/docs/serverless/models"
       }
     },
     {
@@ -43045,6 +43065,78 @@ export const aiModels: AIModels = {
         "supports_parallel_function_calling": false,
         "supports_vision": true,
         "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-56-sol.html"
+      }
+    },
+    {
+      "name": "us.openai.gpt-daybreak-blue-6-sol",
+      "provider": "bedrock_converse",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 922000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.0000022",
+        "output_cost_per_token": "0.000011",
+        "litellm_provider": "bedrock_converse",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-6-sol.html"
+      }
+    },
+    {
+      "name": "global.openai.gpt-daybreak-blue-6-sol",
+      "provider": "bedrock_converse",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 922000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.000002",
+        "output_cost_per_token": "0.00001",
+        "litellm_provider": "bedrock_converse",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-6-sol.html"
+      }
+    },
+    {
+      "name": "us.openai.gpt-daybreak-blue-6-luna",
+      "provider": "bedrock_converse",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 922000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.00000011",
+        "output_cost_per_token": "0.00000055",
+        "litellm_provider": "bedrock_converse",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-6-luna.html"
+      }
+    },
+    {
+      "name": "global.openai.gpt-daybreak-blue-6-luna",
+      "provider": "bedrock_converse",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 922000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.0000001",
+        "output_cost_per_token": "0.0000005",
+        "litellm_provider": "bedrock_converse",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-6-luna.html"
       }
     },
     {
@@ -56277,6 +56369,42 @@ export const aiModels: AIModels = {
       }
     },
     {
+      "name": "perplexity_orchestrator/google/gemini-4-neon",
+      "provider": "perplexity_orchestrator",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 65536,
+        "input_cost_per_token": "0.000003",
+        "output_cost_per_token": "0.000015",
+        "litellm_provider": "perplexity_orchestrator",
+        "mode": "chat",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://docs.perplexity.ai/docs/orchestrator/models"
+      }
+    },
+    {
+      "name": "perplexity_orchestrator/google/gemini-4-hydrogen",
+      "provider": "perplexity_orchestrator",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 65536,
+        "input_cost_per_token": "0.0000015",
+        "output_cost_per_token": "0.0000075",
+        "litellm_provider": "perplexity_orchestrator",
+        "mode": "chat",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://docs.perplexity.ai/docs/orchestrator/models"
+      }
+    },
+    {
       "name": "perplexity_orchestrator/google/gemini-3.8-flash",
       "provider": "perplexity_orchestrator",
       "logo": "/placeholder.svg?height=30&width=30",
@@ -57806,7 +57934,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 1048576,
+        "max_input_tokens": 1000000,
         "max_output_tokens": 1048576,
         "input_cost_per_token": "0.0000003",
         "output_cost_per_token": "0.0000012",
@@ -57815,7 +57943,7 @@ export const aiModels: AIModels = {
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": true,
-        "source": "https://api.together.ai/v1/models"
+        "source": "https://docs.together.ai/docs/serverless/models"
       }
     },
     {
@@ -60479,8 +60607,8 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 1048576,
         "max_output_tokens": 1048576,
-        "input_cost_per_token": "0.00000249998",
-        "output_cost_per_token": "0.00001249997",
+        "input_cost_per_token": "0.00000500003",
+        "output_cost_per_token": "0.00002500001",
         "litellm_provider": "databricks",
         "mode": "chat",
         "supports_function_calling": true,
@@ -64648,6 +64776,24 @@ export const aiModels: AIModels = {
       }
     },
     {
+      "name": "gmi/tencent/hy4-flash",
+      "provider": "gmi",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1000000,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000007",
+        "output_cost_per_token": "0.000000281",
+        "litellm_provider": "gmi",
+        "mode": "chat",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://ie-api.gmicloud.ai/v1/artifact/get_public_artifacts"
+      }
+    },
+    {
       "name": "gmi/tencent/hy4-preview",
       "provider": "gmi",
       "logo": "/placeholder.svg?height=30&width=30",
@@ -65535,8 +65681,8 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 200000,
-        "max_output_tokens": 64000,
+        "max_input_tokens": 1000000,
+        "max_output_tokens": 128000,
         "input_cost_per_token": "0.000008",
         "output_cost_per_token": "0.00004",
         "litellm_provider": "github_copilot",
@@ -66473,8 +66619,8 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 1048576,
         "max_output_tokens": 1048576,
-        "input_cost_per_token": "0.00000249998",
-        "output_cost_per_token": "0.00001249997",
+        "input_cost_per_token": "0.00000500003",
+        "output_cost_per_token": "0.00002500001",
         "litellm_provider": "databricks",
         "mode": "chat",
         "supports_function_calling": true,
@@ -66491,8 +66637,8 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 1048576,
         "max_output_tokens": 1048576,
-        "input_cost_per_token": "0.00000249998",
-        "output_cost_per_token": "0.00001249997",
+        "input_cost_per_token": "0.00000500003",
+        "output_cost_per_token": "0.00002500001",
         "litellm_provider": "databricks",
         "mode": "chat",
         "supports_function_calling": true,
@@ -80367,7 +80513,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 1048576,
+        "max_input_tokens": 1000000,
         "max_output_tokens": 1048576,
         "input_cost_per_token": "0.0000006",
         "output_cost_per_token": "0.0000024",
@@ -80376,7 +80522,7 @@ export const aiModels: AIModels = {
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": true,
-        "source": "https://api.together.ai/v1/models"
+        "source": "https://docs.together.ai/docs/serverless/models"
       }
     },
     {
@@ -80657,14 +80803,14 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 1048576,
         "max_output_tokens": 1048576,
-        "input_cost_per_token": "0.000003",
-        "output_cost_per_token": "0.000015",
+        "input_cost_per_token": "0.00000374997",
+        "output_cost_per_token": "0.00001874999",
         "litellm_provider": "databricks",
         "mode": "chat",
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": true,
-        "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
+        "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
       }
     },
     {
@@ -80691,7 +80837,7 @@ export const aiModels: AIModels = {
       "logo": "/logos/fireworks ai.svg",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 1040000,
+        "max_input_tokens": 1048576,
         "max_output_tokens": null,
         "input_cost_per_token": "0.00000015",
         "output_cost_per_token": "0.0000005",
@@ -80701,6 +80847,114 @@ export const aiModels: AIModels = {
         "supports_parallel_function_calling": false,
         "supports_vision": true,
         "source": "https://api.fireworks.ai/v1/serverless/models?format=nested"
+      }
+    },
+    {
+      "name": "global.amazon.ergo-1.0",
+      "provider": "bedrock_converse",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 868928,
+        "max_output_tokens": 131072,
+        "input_cost_per_token": "0.000001",
+        "output_cost_per_token": "0.000003",
+        "litellm_provider": "bedrock_converse",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html"
+      }
+    },
+    {
+      "name": "us.amazon.ergo-1.0",
+      "provider": "bedrock_converse",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 868928,
+        "max_output_tokens": 131072,
+        "input_cost_per_token": "0.0000011",
+        "output_cost_per_token": "0.0000033",
+        "litellm_provider": "bedrock_converse",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html"
+      }
+    },
+    {
+      "name": "us.openai.gpt-6-cyber",
+      "provider": "bedrock_converse",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 922000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.000022",
+        "output_cost_per_token": "0.00011",
+        "litellm_provider": "bedrock_converse",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-cyber.html"
+      }
+    },
+    {
+      "name": "global.openai.gpt-6-cyber",
+      "provider": "bedrock_converse",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 922000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.00002",
+        "output_cost_per_token": "0.0001",
+        "litellm_provider": "bedrock_converse",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-cyber.html"
+      }
+    },
+    {
+      "name": "baseten/zai-org/GLM-5.4",
+      "provider": "baseten",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 262144,
+        "input_cost_per_token": "0.0000014",
+        "output_cost_per_token": "0.0000044",
+        "litellm_provider": "baseten",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://inference.baseten.co/v1/models"
+      }
+    },
+    {
+      "name": "vertex_ai/deepseek-ai/deepseek-v4.1-flash-1017-maas",
+      "provider": "vertex_ai-deepseek_models",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 1048576,
+        "input_cost_per_token": "0.0000003",
+        "output_cost_per_token": "0.0000012",
+        "litellm_provider": "vertex_ai-deepseek_models",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://cloud.google.com/model-garden/partner-models/pricing"
       }
     }
   ],
@@ -83641,6 +83895,42 @@ export const aiModels: AIModels = {
         "supports_parallel_function_calling": false,
         "supports_vision": false,
         "source": "https://empiriolabs.ai/models/tongyi-embedding-vision-plus"
+      }
+    },
+    {
+      "name": "jina-embeddings-v3",
+      "provider": "jina_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 8192,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000005",
+        "output_cost_per_token": "0",
+        "litellm_provider": "jina_ai",
+        "mode": "embedding",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://api.jina.ai/v1/models"
+      }
+    },
+    {
+      "name": "jina-clip-v2",
+      "provider": "jina_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 8192,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000005",
+        "output_cost_per_token": "0",
+        "litellm_provider": "jina_ai",
+        "mode": "embedding",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://api.jina.ai/v1/models"
       }
     },
     {
@@ -102671,6 +102961,24 @@ export const aiModels: AIModels = {
         "supports_vision": true,
         "source": "https://fal.ai/models/krea/v3/edit/lora"
       }
+    },
+    {
+      "name": "fal_ai/bria/upscale/image/exact",
+      "provider": "fal_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "fal_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://fal.ai/models/bria/upscale/image/exact"
+      }
     }
   ],
   "completion": [
@@ -105815,6 +106123,42 @@ export const aiModels: AIModels = {
         "supports_parallel_function_calling": false,
         "supports_vision": false,
         "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+      }
+    },
+    {
+      "name": "gnani/timbre-v2.5",
+      "provider": "gnani",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "gnani",
+        "mode": "audio_speech",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://docs.gnani.ai/api/TTS/tts-inference"
+      }
+    },
+    {
+      "name": "gnani/timbre-v3.0",
+      "provider": "gnani",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "gnani",
+        "mode": "audio_speech",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://docs.gnani.ai/api/TTS/tts-inference"
       }
     },
     {
