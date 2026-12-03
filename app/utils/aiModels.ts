@@ -6309,6 +6309,42 @@ export const aiModels: AIModels = {
       }
     },
     {
+      "name": "azure_ai/eu/grok-4-1-fast-non-reasoning",
+      "provider": "azure_ai",
+      "logo": "/logos/azure.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 128000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.00000022",
+        "output_cost_per_token": "0.00000055",
+        "litellm_provider": "azure_ai",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20'Azure%20Grok%20Models'%20and%20armRegionName%20eq%20'eastus2'"
+      }
+    },
+    {
+      "name": "azure_ai/us/grok-4-1-fast-non-reasoning",
+      "provider": "azure_ai",
+      "logo": "/logos/azure.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 128000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.00000022",
+        "output_cost_per_token": "0.00000055",
+        "litellm_provider": "azure_ai",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20'Azure%20Grok%20Models'%20and%20armRegionName%20eq%20'eastus2'"
+      }
+    },
+    {
       "name": "azure_ai/grok-4-1-fast-reasoning",
       "provider": "azure_ai",
       "logo": "/logos/azure.svg",
@@ -6324,6 +6360,42 @@ export const aiModels: AIModels = {
         "supports_parallel_function_calling": false,
         "supports_vision": false,
         "source": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'"
+      }
+    },
+    {
+      "name": "azure_ai/eu/grok-4-1-fast-reasoning",
+      "provider": "azure_ai",
+      "logo": "/logos/azure.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 128000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.00000022",
+        "output_cost_per_token": "0.00000055",
+        "litellm_provider": "azure_ai",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20'Azure%20Grok%20Models'%20and%20armRegionName%20eq%20'eastus2'"
+      }
+    },
+    {
+      "name": "azure_ai/us/grok-4-1-fast-reasoning",
+      "provider": "azure_ai",
+      "logo": "/logos/azure.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 128000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.00000022",
+        "output_cost_per_token": "0.00000055",
+        "litellm_provider": "azure_ai",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20'Azure%20Grok%20Models'%20and%20armRegionName%20eq%20'eastus2'"
       }
     },
     {
@@ -13798,15 +13870,16 @@ export const aiModels: AIModels = {
       "logo": "/logos/databricks.svg",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": null,
-        "max_output_tokens": null,
-        "input_cost_per_token": null,
-        "output_cost_per_token": null,
+        "max_input_tokens": 1000000,
+        "max_output_tokens": 1048576,
+        "input_cost_per_token": "0.00000299999",
+        "output_cost_per_token": "0.00001500002",
         "litellm_provider": "databricks",
         "mode": "chat",
-        "supports_function_calling": false,
+        "supports_function_calling": true,
         "supports_parallel_function_calling": false,
-        "supports_vision": false
+        "supports_vision": true,
+        "source": "https://www.databricks.com/product/pricing/foundation-model-serving"
       }
     },
     {
@@ -18251,7 +18324,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 200000,
+        "max_input_tokens": 936000,
         "max_output_tokens": 64000,
         "input_cost_per_token": "0.00001",
         "output_cost_per_token": "0.00005",
@@ -18269,7 +18342,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 200000,
+        "max_input_tokens": 936000,
         "max_output_tokens": 64000,
         "input_cost_per_token": "0.00001",
         "output_cost_per_token": "0.00005",
@@ -18304,8 +18377,8 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 128000,
-        "max_output_tokens": 16000,
+        "max_input_tokens": 936000,
+        "max_output_tokens": 128000,
         "input_cost_per_token": "0.0000001",
         "output_cost_per_token": "0.0000005",
         "litellm_provider": "github_copilot",
@@ -18358,7 +18431,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 200000,
+        "max_input_tokens": 936000,
         "max_output_tokens": 64000,
         "input_cost_per_token": "0.000005",
         "output_cost_per_token": "0.000025",
@@ -18376,7 +18449,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 200000,
+        "max_input_tokens": 1000000,
         "max_output_tokens": 128000,
         "input_cost_per_token": "0.000004",
         "output_cost_per_token": "0.00002",
@@ -18394,7 +18467,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 200000,
+        "max_input_tokens": 936000,
         "max_output_tokens": 64000,
         "input_cost_per_token": "0.000002",
         "output_cost_per_token": "0.00001",
@@ -18412,7 +18485,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 200000,
+        "max_input_tokens": 936000,
         "max_output_tokens": 128000,
         "input_cost_per_token": "0.000002",
         "output_cost_per_token": "0.00001",
@@ -18448,7 +18521,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 200000,
+        "max_input_tokens": 983040,
         "max_output_tokens": 65536,
         "input_cost_per_token": "0.00000075",
         "output_cost_per_token": "0.00000375",
@@ -24139,6 +24212,24 @@ export const aiModels: AIModels = {
       }
     },
     {
+      "name": "mistral/zai-glm-5-4",
+      "provider": "mistral",
+      "logo": "/logos/mistral.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.0000014",
+        "output_cost_per_token": "0.0000044",
+        "litellm_provider": "mistral",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://docs.mistral.ai/models/zai-glm-5-4"
+      }
+    },
+    {
       "name": "mistral/zai-glm-5",
       "provider": "mistral",
       "logo": "/logos/mistral.svg",
@@ -26283,6 +26374,24 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 1048576,
         "max_output_tokens": 1048576,
+        "input_cost_per_token": "0.0000014",
+        "output_cost_per_token": "0.0000044",
+        "litellm_provider": "nebius",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://tokenfactory.nebius.com/api/public/models_info"
+      }
+    },
+    {
+      "name": "nebius/zai-org/GLM-5.4",
+      "provider": "nebius",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
         "input_cost_per_token": "0.0000014",
         "output_cost_per_token": "0.0000044",
         "litellm_provider": "nebius",
@@ -30216,6 +30325,24 @@ export const aiModels: AIModels = {
       }
     },
     {
+      "name": "nvidia_nim/thinkingmachines/inkling-2-small",
+      "provider": "nvidia_nim",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 131072,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "nvidia_nim",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://build.nvidia.com/thinkingmachines/inkling-2-small.md"
+      }
+    },
+    {
       "name": "nvidia_nim/writer/palmyra-creative-122b",
       "provider": "nvidia_nim",
       "logo": "/placeholder.svg?height=30&width=30",
@@ -30534,6 +30661,24 @@ export const aiModels: AIModels = {
         "supports_parallel_function_calling": false,
         "supports_vision": false,
         "source": "https://scx.ai/models/glm-5-3"
+      }
+    },
+    {
+      "name": "scx-ai/GLM-5.4",
+      "provider": "scx-ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 131072,
+        "input_cost_per_token": "0.0000014",
+        "output_cost_per_token": "0.0000044",
+        "litellm_provider": "scx-ai",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://scx.ai/models/glm-5-4"
       }
     },
     {
@@ -43003,14 +43148,14 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 922000,
         "max_output_tokens": 128000,
-        "input_cost_per_token": "0.0000044",
-        "output_cost_per_token": "0.000022",
+        "input_cost_per_token": "0.0000055",
+        "output_cost_per_token": "0.000033",
         "litellm_provider": "bedrock_converse",
         "mode": "chat",
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": true,
-        "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-56-sol.html"
+        "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/index.json"
       }
     },
     {
@@ -43021,14 +43166,14 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 922000,
         "max_output_tokens": 128000,
-        "input_cost_per_token": "0.000004",
-        "output_cost_per_token": "0.00002",
+        "input_cost_per_token": "0.000005",
+        "output_cost_per_token": "0.00003",
         "litellm_provider": "bedrock_converse",
         "mode": "chat",
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": true,
-        "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-56-sol.html"
+        "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/index.json"
       }
     },
     {
@@ -57538,10 +57683,10 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 200000,
+        "max_input_tokens": 983040,
         "max_output_tokens": 65536,
-        "input_cost_per_token": "0.000002",
-        "output_cost_per_token": "0.00001",
+        "input_cost_per_token": "0.000004",
+        "output_cost_per_token": "0.00002",
         "litellm_provider": "github_copilot",
         "mode": "chat",
         "supports_function_calling": true,
@@ -57647,7 +57792,7 @@ export const aiModels: AIModels = {
       "sample_spec": {
         "max_tokens": null,
         "max_input_tokens": 1048576,
-        "max_output_tokens": 1048576,
+        "max_output_tokens": 393216,
         "input_cost_per_token": "0.0000003",
         "output_cost_per_token": "0.0000012",
         "litellm_provider": "vertex_ai-deepseek_models",
@@ -60523,7 +60668,7 @@ export const aiModels: AIModels = {
         "mode": "chat",
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
-        "supports_vision": false,
+        "supports_vision": true,
         "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
       }
     },
@@ -60715,14 +60860,14 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 1048576,
         "max_output_tokens": 131072,
-        "input_cost_per_token": "0.0000021",
-        "output_cost_per_token": "0.0000105",
+        "input_cost_per_token": "0.0000015",
+        "output_cost_per_token": "0.0000075",
         "litellm_provider": "fireworks_ai",
         "mode": "chat",
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": true,
-        "source": "https://api.fireworks.ai/v1/serverless/models"
+        "source": "https://docs.fireworks.ai/serverless/pricing"
       }
     },
     {
@@ -65708,7 +65853,7 @@ export const aiModels: AIModels = {
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": true,
-        "source": "https://api.together.ai/v1/models"
+        "source": "https://www.together.ai/models/elorian-glimpse"
       }
     },
     {
@@ -80946,7 +81091,7 @@ export const aiModels: AIModels = {
       "sample_spec": {
         "max_tokens": null,
         "max_input_tokens": 1048576,
-        "max_output_tokens": 1048576,
+        "max_output_tokens": 393216,
         "input_cost_per_token": "0.0000003",
         "output_cost_per_token": "0.0000012",
         "litellm_provider": "vertex_ai-deepseek_models",
@@ -80955,6 +81100,24 @@ export const aiModels: AIModels = {
         "supports_parallel_function_calling": false,
         "supports_vision": true,
         "source": "https://cloud.google.com/model-garden/partner-models/pricing"
+      }
+    },
+    {
+      "name": "together_ai/stepfun-ai/Step-5",
+      "provider": "together_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 1048576,
+        "input_cost_per_token": "0.000001",
+        "output_cost_per_token": "0.0000027",
+        "litellm_provider": "together_ai",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://api.together.ai/v1/models"
       }
     }
   ],
@@ -83653,7 +83816,7 @@ export const aiModels: AIModels = {
       "logo": "/logos/azure.svg",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 8191,
+        "max_input_tokens": 8192,
         "max_output_tokens": null,
         "input_cost_per_token": "0.000000163",
         "output_cost_per_token": "0",
@@ -83670,7 +83833,7 @@ export const aiModels: AIModels = {
       "logo": "/logos/azure.svg",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 8191,
+        "max_input_tokens": 8192,
         "max_output_tokens": null,
         "input_cost_per_token": "0.000000025",
         "output_cost_per_token": "0",
@@ -89084,6 +89247,150 @@ export const aiModels: AIModels = {
       }
     },
     {
+      "name": "fal_ai/fal-ai/hunyuan3d-v3/text-to-3d",
+      "provider": "fal_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "fal_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://fal.ai/models/fal-ai/hunyuan3d-v3/text-to-3d"
+      }
+    },
+    {
+      "name": "fal_ai/fal-ai/hunyuan3d-v3/image-to-3d",
+      "provider": "fal_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "fal_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://fal.ai/models/fal-ai/hunyuan3d-v3/image-to-3d"
+      }
+    },
+    {
+      "name": "fal_ai/meshy/v7.1/text-to-3d",
+      "provider": "fal_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "fal_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://fal.ai/models/meshy/v7.1/text-to-3d"
+      }
+    },
+    {
+      "name": "fal_ai/meshy/v7.1/image-to-3d",
+      "provider": "fal_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "fal_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://fal.ai/models/meshy/v7.1/image-to-3d"
+      }
+    },
+    {
+      "name": "fal_ai/meshy/v7.1/multi-image-to-3d",
+      "provider": "fal_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "fal_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://fal.ai/models/meshy/v7.1/multi-image-to-3d"
+      }
+    },
+    {
+      "name": "fal_ai/tripo3d/h3.1/text-to-3d",
+      "provider": "fal_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "fal_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://fal.ai/models/tripo3d/h3.1/text-to-3d"
+      }
+    },
+    {
+      "name": "fal_ai/tripo3d/h3.1/image-to-3d",
+      "provider": "fal_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "fal_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://fal.ai/models/tripo3d/h3.1/image-to-3d"
+      }
+    },
+    {
+      "name": "fal_ai/tripo3d/h3.1/multiview-to-3d",
+      "provider": "fal_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "fal_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://fal.ai/models/tripo3d/h3.1/multiview-to-3d"
+      }
+    },
+    {
       "name": "fal_ai/fal-ai/flux-lora-depth",
       "provider": "fal_ai",
       "logo": "/placeholder.svg?height=30&width=30",
@@ -89333,42 +89640,6 @@ export const aiModels: AIModels = {
         "supports_parallel_function_calling": false,
         "supports_vision": true,
         "source": "https://ai.google.dev/gemini-api/docs/pricing"
-      }
-    },
-    {
-      "name": "gemini/imagen-3.0-fast-generate-001",
-      "provider": "gemini",
-      "logo": "/logos/google.svg",
-      "sample_spec": {
-        "max_tokens": null,
-        "max_input_tokens": null,
-        "max_output_tokens": null,
-        "input_cost_per_token": null,
-        "output_cost_per_token": null,
-        "litellm_provider": "gemini",
-        "mode": "image_generation",
-        "supports_function_calling": false,
-        "supports_parallel_function_calling": false,
-        "supports_vision": false,
-        "source": "https://cloud.google.com/vertex-ai/generative-ai/pricing"
-      }
-    },
-    {
-      "name": "gemini/imagen-3.0-generate-001",
-      "provider": "gemini",
-      "logo": "/logos/google.svg",
-      "sample_spec": {
-        "max_tokens": null,
-        "max_input_tokens": null,
-        "max_output_tokens": null,
-        "input_cost_per_token": null,
-        "output_cost_per_token": null,
-        "litellm_provider": "gemini",
-        "mode": "image_generation",
-        "supports_function_calling": false,
-        "supports_parallel_function_calling": false,
-        "supports_vision": false,
-        "source": "https://cloud.google.com/vertex-ai/generative-ai/pricing"
       }
     },
     {
@@ -102979,6 +103250,78 @@ export const aiModels: AIModels = {
         "supports_vision": true,
         "source": "https://fal.ai/models/bria/upscale/image/exact"
       }
+    },
+    {
+      "name": "fal_ai/blackforestlabs/flux-3.1/text-to-image",
+      "provider": "fal_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "fal_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://fal.ai/models/blackforestlabs/flux-3.1/text-to-image"
+      }
+    },
+    {
+      "name": "fal_ai/blackforestlabs/flux-3.1/edit-image",
+      "provider": "fal_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "fal_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://fal.ai/models/blackforestlabs/flux-3.1/edit-image"
+      }
+    },
+    {
+      "name": "fal_ai/blackforestlabs/flux-3.1/fast/text-to-image",
+      "provider": "fal_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "fal_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://fal.ai/models/blackforestlabs/flux-3.1/fast/text-to-image"
+      }
+    },
+    {
+      "name": "fal_ai/blackforestlabs/flux-3.1/fast/edit-image",
+      "provider": "fal_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "fal_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://fal.ai/models/blackforestlabs/flux-3.1/fast/edit-image"
+      }
     }
   ],
   "completion": [
@@ -105459,6 +105802,312 @@ export const aiModels: AIModels = {
       }
     },
     {
+      "name": "zoom_ai/add-on/diarization",
+      "provider": "zoom_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "zoom_ai",
+        "mode": "audio_transcription",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://www.zoom.ai/pricing"
+      }
+    },
+    {
+      "name": "zoom_ai/add-on/language_detection",
+      "provider": "zoom_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "zoom_ai",
+        "mode": "audio_transcription",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://www.zoom.ai/pricing"
+      }
+    },
+    {
+      "name": "zoom_ai/add-on/text_polishing",
+      "provider": "zoom_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "zoom_ai",
+        "mode": "audio_transcription",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://www.zoom.ai/pricing"
+      }
+    },
+    {
+      "name": "zoom_ai/auto",
+      "provider": "zoom_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "zoom_ai",
+        "mode": "audio_transcription",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://www.zoom.ai/pricing"
+      }
+    },
+    {
+      "name": "zoom_ai/whisper",
+      "provider": "zoom_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "zoom_ai",
+        "mode": "audio_transcription",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://www.zoom.ai/pricing"
+      }
+    },
+    {
+      "name": "zoom_ai/zoom-scribe-ar",
+      "provider": "zoom_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "zoom_ai",
+        "mode": "audio_transcription",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://www.zoom.ai/pricing"
+      }
+    },
+    {
+      "name": "zoom_ai/zoom-scribe-de",
+      "provider": "zoom_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "zoom_ai",
+        "mode": "audio_transcription",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://www.zoom.ai/pricing"
+      }
+    },
+    {
+      "name": "zoom_ai/zoom-scribe-en",
+      "provider": "zoom_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "zoom_ai",
+        "mode": "audio_transcription",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://www.zoom.ai/pricing"
+      }
+    },
+    {
+      "name": "zoom_ai/zoom-scribe-en-pro",
+      "provider": "zoom_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "zoom_ai",
+        "mode": "audio_transcription",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://www.zoom.ai/pricing"
+      }
+    },
+    {
+      "name": "zoom_ai/zoom-scribe-es",
+      "provider": "zoom_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "zoom_ai",
+        "mode": "audio_transcription",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://www.zoom.ai/pricing"
+      }
+    },
+    {
+      "name": "zoom_ai/zoom-scribe-fr",
+      "provider": "zoom_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "zoom_ai",
+        "mode": "audio_transcription",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://www.zoom.ai/pricing"
+      }
+    },
+    {
+      "name": "zoom_ai/zoom-scribe-it",
+      "provider": "zoom_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "zoom_ai",
+        "mode": "audio_transcription",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://www.zoom.ai/pricing"
+      }
+    },
+    {
+      "name": "zoom_ai/zoom-scribe-ja",
+      "provider": "zoom_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "zoom_ai",
+        "mode": "audio_transcription",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://www.zoom.ai/pricing"
+      }
+    },
+    {
+      "name": "zoom_ai/zoom-scribe-ko",
+      "provider": "zoom_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "zoom_ai",
+        "mode": "audio_transcription",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://www.zoom.ai/pricing"
+      }
+    },
+    {
+      "name": "zoom_ai/zoom-scribe-multilingual",
+      "provider": "zoom_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "zoom_ai",
+        "mode": "audio_transcription",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://www.zoom.ai/pricing"
+      }
+    },
+    {
+      "name": "zoom_ai/zoom-scribe-pt",
+      "provider": "zoom_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "zoom_ai",
+        "mode": "audio_transcription",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://www.zoom.ai/pricing"
+      }
+    },
+    {
+      "name": "zoom_ai/zoom-scribe-zh",
+      "provider": "zoom_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "zoom_ai",
+        "mode": "audio_transcription",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://www.zoom.ai/pricing"
+      }
+    },
+    {
       "name": "gpt-transcribe",
       "provider": "openai",
       "logo": "/logos/openai.svg",
@@ -105730,6 +106379,42 @@ export const aiModels: AIModels = {
     },
     {
       "name": "elevenlabs/scribe_v2_realtime/keyterms",
+      "provider": "elevenlabs",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "elevenlabs",
+        "mode": "audio_transcription",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://elevenlabs.io/pricing/api"
+      }
+    },
+    {
+      "name": "elevenlabs/scribe_v3_live",
+      "provider": "elevenlabs",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "elevenlabs",
+        "mode": "audio_transcription",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://elevenlabs.io/pricing/api"
+      }
+    },
+    {
+      "name": "elevenlabs/scribe_v3_live/keyterms",
       "provider": "elevenlabs",
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
@@ -107561,6 +108246,24 @@ export const aiModels: AIModels = {
     },
     {
       "name": "runwayml/eleven_v4",
+      "provider": "runwayml",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "runwayml",
+        "mode": "audio_speech",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://docs.dev.runwayml.com/guides/pricing/"
+      }
+    },
+    {
+      "name": "runwayml/eleven_v4_turbo",
       "provider": "runwayml",
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
