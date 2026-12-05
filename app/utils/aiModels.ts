@@ -21098,13 +21098,14 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 131072,
         "max_output_tokens": 65536,
-        "input_cost_per_token": "0.000000075",
-        "output_cost_per_token": "0.0000003",
+        "input_cost_per_token": "0.00000017",
+        "output_cost_per_token": "0.00000036",
         "litellm_provider": "groq",
         "mode": "chat",
         "supports_function_calling": true,
         "supports_parallel_function_calling": true,
-        "supports_vision": false
+        "supports_vision": false,
+        "source": "https://console.groq.com/docs/model/openai/gpt-oss-20b"
       }
     },
     {
@@ -21115,13 +21116,14 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 131072,
         "max_output_tokens": 65536,
-        "input_cost_per_token": "0.000000075",
-        "output_cost_per_token": "0.0000003",
+        "input_cost_per_token": "0.00000017",
+        "output_cost_per_token": "0.00000036",
         "litellm_provider": "groq",
         "mode": "chat",
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
-        "supports_vision": false
+        "supports_vision": false,
+        "source": "https://console.groq.com/docs/model/openai/gpt-oss-safeguard-20b"
       }
     },
     {
@@ -107501,7 +107503,7 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": null,
         "max_output_tokens": null,
-        "input_cost_per_token": null,
+        "input_cost_per_token": "0.000002",
         "output_cost_per_token": "0.000012",
         "litellm_provider": "vertex_ai",
         "mode": "audio_transcription",
