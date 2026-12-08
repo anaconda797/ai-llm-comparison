@@ -81355,6 +81355,24 @@ export const aiModels: AIModels = {
         "supports_vision": true,
         "source": "https://api.together.ai/v1/models"
       }
+    },
+    {
+      "name": "databricks/system.ai.amazon-ergo-1-0",
+      "provider": "databricks",
+      "logo": "/logos/databricks.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 868928,
+        "max_output_tokens": 131072,
+        "input_cost_per_token": "0",
+        "output_cost_per_token": "0",
+        "litellm_provider": "databricks",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models"
+      }
     }
   ],
   "embedding": [
