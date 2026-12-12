@@ -38290,6 +38290,24 @@ export const aiModels: AIModels = {
       }
     },
     {
+      "name": "zai/glm-5.4",
+      "provider": "zai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1000000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.0000014",
+        "output_cost_per_token": "0.0000044",
+        "litellm_provider": "zai",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://docs.z.ai/guides/overview/pricing"
+      }
+    },
+    {
       "name": "zai/glm-5.3-flash",
       "provider": "zai",
       "logo": "/placeholder.svg?height=30&width=30",
@@ -60128,31 +60146,13 @@ export const aiModels: AIModels = {
       }
     },
     {
-      "name": "opencode_go/glm-5.2",
-      "provider": "opencode_go",
-      "logo": "/placeholder.svg?height=30&width=30",
-      "sample_spec": {
-        "max_tokens": null,
-        "max_input_tokens": 1000000,
-        "max_output_tokens": 131072,
-        "input_cost_per_token": "0.0000014",
-        "output_cost_per_token": "0.0000044",
-        "litellm_provider": "opencode_go",
-        "mode": "chat",
-        "supports_function_calling": true,
-        "supports_parallel_function_calling": false,
-        "supports_vision": false,
-        "source": "https://opencode.ai/v2/docs/console/go/"
-      }
-    },
-    {
       "name": "opencode_go/kimi-k3.1-pro",
       "provider": "opencode_go",
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
         "max_input_tokens": 1048576,
-        "max_output_tokens": 131072,
+        "max_output_tokens": 1048576,
         "input_cost_per_token": "0.000002",
         "output_cost_per_token": "0.00001",
         "litellm_provider": "opencode_go",
@@ -60170,7 +60170,7 @@ export const aiModels: AIModels = {
       "sample_spec": {
         "max_tokens": null,
         "max_input_tokens": 1048576,
-        "max_output_tokens": 131072,
+        "max_output_tokens": 1048576,
         "input_cost_per_token": "0.000003",
         "output_cost_per_token": "0.000015",
         "litellm_provider": "opencode_go",
@@ -60178,42 +60178,6 @@ export const aiModels: AIModels = {
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": true,
-        "source": "https://opencode.ai/v2/docs/console/go/"
-      }
-    },
-    {
-      "name": "opencode_go/kimi-k2.7-code",
-      "provider": "opencode_go",
-      "logo": "/placeholder.svg?height=30&width=30",
-      "sample_spec": {
-        "max_tokens": null,
-        "max_input_tokens": 262144,
-        "max_output_tokens": 262144,
-        "input_cost_per_token": "0.0000009499999999999999",
-        "output_cost_per_token": "0.000004",
-        "litellm_provider": "opencode_go",
-        "mode": "chat",
-        "supports_function_calling": true,
-        "supports_parallel_function_calling": false,
-        "supports_vision": true,
-        "source": "https://opencode.ai/v2/docs/console/go/"
-      }
-    },
-    {
-      "name": "opencode_go/longcat-2.0",
-      "provider": "opencode_go",
-      "logo": "/placeholder.svg?height=30&width=30",
-      "sample_spec": {
-        "max_tokens": null,
-        "max_input_tokens": 1000000,
-        "max_output_tokens": 131072,
-        "input_cost_per_token": "0.0000003",
-        "output_cost_per_token": "0.0000012",
-        "litellm_provider": "opencode_go",
-        "mode": "chat",
-        "supports_function_calling": true,
-        "supports_parallel_function_calling": false,
-        "supports_vision": false,
         "source": "https://opencode.ai/v2/docs/console/go/"
       }
     },
@@ -60290,49 +60254,13 @@ export const aiModels: AIModels = {
       }
     },
     {
-      "name": "opencode_go/mimo-v2.5",
-      "provider": "opencode_go",
-      "logo": "/placeholder.svg?height=30&width=30",
-      "sample_spec": {
-        "max_tokens": null,
-        "max_input_tokens": 1000000,
-        "max_output_tokens": 128000,
-        "input_cost_per_token": "0.00000014",
-        "output_cost_per_token": "0.00000028",
-        "litellm_provider": "opencode_go",
-        "mode": "chat",
-        "supports_function_calling": true,
-        "supports_parallel_function_calling": false,
-        "supports_vision": true,
-        "source": "https://opencode.ai/v2/docs/console/go/"
-      }
-    },
-    {
-      "name": "opencode_go/mimo-v2.5-pro",
-      "provider": "opencode_go",
-      "logo": "/placeholder.svg?height=30&width=30",
-      "sample_spec": {
-        "max_tokens": null,
-        "max_input_tokens": 1048576,
-        "max_output_tokens": 128000,
-        "input_cost_per_token": "0.000000435",
-        "output_cost_per_token": "0.00000087",
-        "litellm_provider": "opencode_go",
-        "mode": "chat",
-        "supports_function_calling": true,
-        "supports_parallel_function_calling": false,
-        "supports_vision": false,
-        "source": "https://opencode.ai/v2/docs/console/go/"
-      }
-    },
-    {
       "name": "opencode_go/minimax-m3.1-flash",
       "provider": "opencode_go",
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
         "max_input_tokens": 1000000,
-        "max_output_tokens": 512000,
+        "max_output_tokens": 524288,
         "input_cost_per_token": "0.00000015",
         "output_cost_per_token": "0.0000006",
         "litellm_provider": "opencode_go",
@@ -60412,96 +60340,6 @@ export const aiModels: AIModels = {
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": true,
-        "source": "https://opencode.ai/v2/docs/console/go/"
-      }
-    },
-    {
-      "name": "opencode_go/hy4-preview",
-      "provider": "opencode_go",
-      "logo": "/placeholder.svg?height=30&width=30",
-      "sample_spec": {
-        "max_tokens": null,
-        "max_input_tokens": 1024000,
-        "max_output_tokens": 64000,
-        "input_cost_per_token": "0.000000834",
-        "output_cost_per_token": "0.000002501",
-        "litellm_provider": "opencode_go",
-        "mode": "chat",
-        "supports_function_calling": true,
-        "supports_parallel_function_calling": false,
-        "supports_vision": false,
-        "source": "https://opencode.ai/v2/docs/console/go/"
-      }
-    },
-    {
-      "name": "opencode_go/hy3",
-      "provider": "opencode_go",
-      "logo": "/placeholder.svg?height=30&width=30",
-      "sample_spec": {
-        "max_tokens": null,
-        "max_input_tokens": 192000,
-        "max_output_tokens": 128000,
-        "input_cost_per_token": "0.00000014",
-        "output_cost_per_token": "0.00000058",
-        "litellm_provider": "opencode_go",
-        "mode": "chat",
-        "supports_function_calling": true,
-        "supports_parallel_function_calling": false,
-        "supports_vision": false,
-        "source": "https://opencode.ai/v2/docs/console/go/"
-      }
-    },
-    {
-      "name": "opencode_go/longcat-2.5-preview-free",
-      "provider": "opencode_go",
-      "logo": "/placeholder.svg?height=30&width=30",
-      "sample_spec": {
-        "max_tokens": null,
-        "max_input_tokens": 1000000,
-        "max_output_tokens": 131072,
-        "input_cost_per_token": "0",
-        "output_cost_per_token": "0",
-        "litellm_provider": "opencode_go",
-        "mode": "chat",
-        "supports_function_calling": true,
-        "supports_parallel_function_calling": false,
-        "supports_vision": true,
-        "source": "https://opencode.ai/v2/docs/console/go/"
-      }
-    },
-    {
-      "name": "opencode_go/step-5-preview",
-      "provider": "opencode_go",
-      "logo": "/placeholder.svg?height=30&width=30",
-      "sample_spec": {
-        "max_tokens": null,
-        "max_input_tokens": 1000000,
-        "max_output_tokens": 65536,
-        "input_cost_per_token": "0.000001",
-        "output_cost_per_token": "0.0000027",
-        "litellm_provider": "opencode_go",
-        "mode": "chat",
-        "supports_function_calling": true,
-        "supports_parallel_function_calling": false,
-        "supports_vision": true,
-        "source": "https://opencode.ai/v2/docs/console/go/"
-      }
-    },
-    {
-      "name": "opencode_go/beam-free",
-      "provider": "opencode_go",
-      "logo": "/placeholder.svg?height=30&width=30",
-      "sample_spec": {
-        "max_tokens": null,
-        "max_input_tokens": 1048576,
-        "max_output_tokens": 131072,
-        "input_cost_per_token": "0",
-        "output_cost_per_token": "0",
-        "litellm_provider": "opencode_go",
-        "mode": "chat",
-        "supports_function_calling": true,
-        "supports_parallel_function_calling": false,
-        "supports_vision": false,
         "source": "https://opencode.ai/v2/docs/console/go/"
       }
     },
@@ -69024,6 +68862,24 @@ export const aiModels: AIModels = {
         "supports_parallel_function_calling": false,
         "supports_vision": false,
         "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+      }
+    },
+    {
+      "name": "gpt-6.3-astra",
+      "provider": "openai",
+      "logo": "/logos/openai.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 922000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.000008",
+        "output_cost_per_token": "0.00004",
+        "litellm_provider": "openai",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": true,
+        "supports_vision": true,
+        "source": "https://developers.openai.com/api/docs/pricing"
       }
     },
     {
@@ -83625,6 +83481,150 @@ export const aiModels: AIModels = {
       }
     },
     {
+      "name": "sarvam/qwen38-27b",
+      "provider": "sarvam",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 262144,
+        "max_output_tokens": 262144,
+        "input_cost_per_token": "0.0000001914893617",
+        "output_cost_per_token": "0.000002446808511",
+        "litellm_provider": "sarvam",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": true,
+        "supports_vision": true,
+        "source": "https://www.sarvam.ai/token-factory/pricing"
+      }
+    },
+    {
+      "name": "opencode_go/glm-5.4",
+      "provider": "opencode_go",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1000000,
+        "max_output_tokens": 131072,
+        "input_cost_per_token": "0.0000014",
+        "output_cost_per_token": "0.0000044",
+        "litellm_provider": "opencode_go",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://opencode.ai/v2/docs/console/go/"
+      }
+    },
+    {
+      "name": "opencode_go/hy4",
+      "provider": "opencode_go",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 983040,
+        "max_output_tokens": 65536,
+        "input_cost_per_token": "0.000000834",
+        "output_cost_per_token": "0.000002501",
+        "litellm_provider": "opencode_go",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://opencode.ai/v2/docs/console/go/"
+      }
+    },
+    {
+      "name": "opencode_go/hy4-flash",
+      "provider": "opencode_go",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 983040,
+        "max_output_tokens": 65536,
+        "input_cost_per_token": "0.00000007",
+        "output_cost_per_token": "0.000000281",
+        "litellm_provider": "opencode_go",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://opencode.ai/v2/docs/console/go/"
+      }
+    },
+    {
+      "name": "opencode_go/longcat-2.5",
+      "provider": "opencode_go",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1000000,
+        "max_output_tokens": 262144,
+        "input_cost_per_token": "0.0000003",
+        "output_cost_per_token": "0.0000012",
+        "litellm_provider": "opencode_go",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://opencode.ai/v2/docs/console/go/"
+      }
+    },
+    {
+      "name": "opencode_go/minimax-m4",
+      "provider": "opencode_go",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1000000,
+        "max_output_tokens": 262144,
+        "input_cost_per_token": "0.0000008",
+        "output_cost_per_token": "0.0000031",
+        "litellm_provider": "opencode_go",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://opencode.ai/v2/docs/console/go/"
+      }
+    },
+    {
+      "name": "opencode_go/step-5",
+      "provider": "opencode_go",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1000000,
+        "max_output_tokens": 65536,
+        "input_cost_per_token": "0.000001",
+        "output_cost_per_token": "0.0000027",
+        "litellm_provider": "opencode_go",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://opencode.ai/zen/go/v1/models"
+      }
+    },
+    {
+      "name": "opencode_go/qwen4-max",
+      "provider": "opencode_go",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1000000,
+        "max_output_tokens": 262144,
+        "input_cost_per_token": "0.0000015",
+        "output_cost_per_token": "0.0000045",
+        "litellm_provider": "opencode_go",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://opencode.ai/v2/docs/console/go/"
+      }
+    },
+    {
       "name": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-spot",
       "provider": "together_ai",
       "logo": "/placeholder.svg?height=30&width=30",
@@ -83640,6 +83640,42 @@ export const aiModels: AIModels = {
         "supports_parallel_function_calling": false,
         "supports_vision": true,
         "source": "https://api.together.ai/v1/models"
+      }
+    },
+    {
+      "name": "global.openai.gpt-6.3-astra",
+      "provider": "bedrock_converse",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 922000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.000008",
+        "output_cost_per_token": "0.00004",
+        "litellm_provider": "bedrock_converse",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://developers.openai.com/api/docs/pricing"
+      }
+    },
+    {
+      "name": "us.openai.gpt-6.3-astra",
+      "provider": "bedrock_converse",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 922000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.0000088",
+        "output_cost_per_token": "0.000044",
+        "litellm_provider": "bedrock_converse",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://developers.openai.com/api/docs/pricing"
       }
     }
   ],
