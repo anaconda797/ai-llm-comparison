@@ -30903,6 +30903,24 @@ export const aiModels: AIModels = {
       }
     },
     {
+      "name": "resetdata/deepseek/deepseek-v4.1-flash",
+      "provider": "resetdata",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 65536,
+        "input_cost_per_token": "0.0000001446",
+        "output_cost_per_token": "0.0000005784",
+        "litellm_provider": "resetdata",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://docs.resetdata.ai/models/overview"
+      }
+    },
+    {
       "name": "resetdata/google/gemma-4-26b-a4b-it",
       "provider": "resetdata",
       "logo": "/placeholder.svg?height=30&width=30",
