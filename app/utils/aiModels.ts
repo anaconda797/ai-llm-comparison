@@ -16505,14 +16505,14 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 1048576,
         "max_output_tokens": 1048576,
-        "input_cost_per_token": "0.0000025",
-        "output_cost_per_token": "0.0000125",
+        "input_cost_per_token": "0.0000015",
+        "output_cost_per_token": "0.00001",
         "litellm_provider": "sail",
         "mode": "chat",
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": false,
-        "source": "https://docs.sailresearch.com/models"
+        "source": "https://docs.sailresearch.com/pricing"
       }
     },
     {
@@ -16522,7 +16522,7 @@ export const aiModels: AIModels = {
       "sample_spec": {
         "max_tokens": null,
         "max_input_tokens": 1048576,
-        "max_output_tokens": 1048576,
+        "max_output_tokens": 131072,
         "input_cost_per_token": "0.00000098",
         "output_cost_per_token": "0.00000308",
         "litellm_provider": "sail",
@@ -16540,15 +16540,15 @@ export const aiModels: AIModels = {
       "sample_spec": {
         "max_tokens": null,
         "max_input_tokens": 1048576,
-        "max_output_tokens": 1048576,
+        "max_output_tokens": 131072,
         "input_cost_per_token": "0.00000011",
-        "output_cost_per_token": "0.00000035",
+        "output_cost_per_token": "0.0000005",
         "litellm_provider": "sail",
         "mode": "chat",
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": false,
-        "source": "https://docs.sailresearch.com/models"
+        "source": "https://docs.sailresearch.com/pricing"
       }
     },
     {
@@ -16594,7 +16594,7 @@ export const aiModels: AIModels = {
       "sample_spec": {
         "max_tokens": null,
         "max_input_tokens": 1048576,
-        "max_output_tokens": 1048576,
+        "max_output_tokens": 384000,
         "input_cost_per_token": "0.00000009",
         "output_cost_per_token": "0.0000003",
         "litellm_provider": "sail",
@@ -16602,7 +16602,43 @@ export const aiModels: AIModels = {
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": false,
-        "source": "https://docs.sailresearch.com/models"
+        "source": "https://docs.sailresearch.com/pricing"
+      }
+    },
+    {
+      "name": "sail/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "provider": "sail",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 384000,
+        "input_cost_per_token": "0.00000009",
+        "output_cost_per_token": "0.0000003",
+        "litellm_provider": "sail",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://docs.sailresearch.com/pricing"
+      }
+    },
+    {
+      "name": "sail/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "provider": "sail",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 384000,
+        "input_cost_per_token": "0.00000009",
+        "output_cost_per_token": "0.0000003",
+        "litellm_provider": "sail",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://docs.sailresearch.com/pricing"
       }
     },
     {
@@ -56486,7 +56522,7 @@ export const aiModels: AIModels = {
       "sample_spec": {
         "max_tokens": null,
         "max_input_tokens": 1000000,
-        "max_output_tokens": 131072,
+        "max_output_tokens": 128000,
         "input_cost_per_token": "0.0000033",
         "output_cost_per_token": "0.0000165",
         "litellm_provider": "bedrock_converse",
@@ -56504,7 +56540,7 @@ export const aiModels: AIModels = {
       "sample_spec": {
         "max_tokens": null,
         "max_input_tokens": 1000000,
-        "max_output_tokens": 131072,
+        "max_output_tokens": 128000,
         "input_cost_per_token": "0.000003",
         "output_cost_per_token": "0.000015",
         "litellm_provider": "bedrock_converse",
@@ -56522,7 +56558,7 @@ export const aiModels: AIModels = {
       "sample_spec": {
         "max_tokens": null,
         "max_input_tokens": 1000000,
-        "max_output_tokens": 131072,
+        "max_output_tokens": 128000,
         "input_cost_per_token": "0.0000033",
         "output_cost_per_token": "0.0000165",
         "litellm_provider": "bedrock_converse",
@@ -58951,7 +58987,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 1000000,
+        "max_input_tokens": 872000,
         "max_output_tokens": 128000,
         "input_cost_per_token": "0.00000168",
         "output_cost_per_token": "0.00000528",
@@ -58960,7 +58996,7 @@ export const aiModels: AIModels = {
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": false,
-        "source": "https://aws.amazon.com/bedrock/pricing/"
+        "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5-3.html"
       }
     },
     {
@@ -58969,7 +59005,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 1000000,
+        "max_input_tokens": 872000,
         "max_output_tokens": 128000,
         "input_cost_per_token": "0.000001848",
         "output_cost_per_token": "0.000005808",
@@ -58978,7 +59014,7 @@ export const aiModels: AIModels = {
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": false,
-        "source": "https://aws.amazon.com/bedrock/pricing/"
+        "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5-3.html"
       }
     },
     {
@@ -59024,7 +59060,7 @@ export const aiModels: AIModels = {
       "sample_spec": {
         "max_tokens": null,
         "max_input_tokens": 1000000,
-        "max_output_tokens": 131072,
+        "max_output_tokens": 128000,
         "input_cost_per_token": "0.0000033",
         "output_cost_per_token": "0.0000165",
         "litellm_provider": "bedrock_converse",
@@ -69058,7 +69094,7 @@ export const aiModels: AIModels = {
         "mode": "chat",
         "supports_function_calling": false,
         "supports_parallel_function_calling": false,
-        "supports_vision": false,
+        "supports_vision": true,
         "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
       }
     },
@@ -83283,6 +83319,312 @@ export const aiModels: AIModels = {
       }
     },
     {
+      "name": "anthropic_google_cloud/claude-fable-5-2",
+      "provider": "anthropic_google_cloud",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1000000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.000008",
+        "output_cost_per_token": "0.00004",
+        "litellm_provider": "anthropic_google_cloud",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+      }
+    },
+    {
+      "name": "anthropic_google_cloud/claude-fable-5-1",
+      "provider": "anthropic_google_cloud",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1000000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.00001",
+        "output_cost_per_token": "0.00005",
+        "litellm_provider": "anthropic_google_cloud",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+      }
+    },
+    {
+      "name": "anthropic_google_cloud/claude-fable-5",
+      "provider": "anthropic_google_cloud",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1000000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.00001",
+        "output_cost_per_token": "0.00005",
+        "litellm_provider": "anthropic_google_cloud",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+      }
+    },
+    {
+      "name": "anthropic_google_cloud/claude-mythos-5-2",
+      "provider": "anthropic_google_cloud",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1000000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.000008",
+        "output_cost_per_token": "0.00004",
+        "litellm_provider": "anthropic_google_cloud",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+      }
+    },
+    {
+      "name": "anthropic_google_cloud/claude-mythos-5-1",
+      "provider": "anthropic_google_cloud",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1000000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.00001",
+        "output_cost_per_token": "0.00005",
+        "litellm_provider": "anthropic_google_cloud",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+      }
+    },
+    {
+      "name": "anthropic_google_cloud/claude-mythos-5",
+      "provider": "anthropic_google_cloud",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1000000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.00001",
+        "output_cost_per_token": "0.00005",
+        "litellm_provider": "anthropic_google_cloud",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+      }
+    },
+    {
+      "name": "anthropic_google_cloud/claude-opus-5-5",
+      "provider": "anthropic_google_cloud",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1000000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.000004",
+        "output_cost_per_token": "0.00002",
+        "litellm_provider": "anthropic_google_cloud",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+      }
+    },
+    {
+      "name": "anthropic_google_cloud/claude-opus-5",
+      "provider": "anthropic_google_cloud",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1000000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.000005",
+        "output_cost_per_token": "0.000025",
+        "litellm_provider": "anthropic_google_cloud",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+      }
+    },
+    {
+      "name": "anthropic_google_cloud/claude-opus-4-8",
+      "provider": "anthropic_google_cloud",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1000000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.000005",
+        "output_cost_per_token": "0.000025",
+        "litellm_provider": "anthropic_google_cloud",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+      }
+    },
+    {
+      "name": "anthropic_google_cloud/claude-opus-4-7",
+      "provider": "anthropic_google_cloud",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1000000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.000005",
+        "output_cost_per_token": "0.000025",
+        "litellm_provider": "anthropic_google_cloud",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+      }
+    },
+    {
+      "name": "anthropic_google_cloud/claude-opus-4-6",
+      "provider": "anthropic_google_cloud",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1000000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.000005",
+        "output_cost_per_token": "0.000025",
+        "litellm_provider": "anthropic_google_cloud",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+      }
+    },
+    {
+      "name": "anthropic_google_cloud/claude-opus-4-5-20251101",
+      "provider": "anthropic_google_cloud",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 200000,
+        "max_output_tokens": 64000,
+        "input_cost_per_token": "0.000005",
+        "output_cost_per_token": "0.000025",
+        "litellm_provider": "anthropic_google_cloud",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+      }
+    },
+    {
+      "name": "anthropic_google_cloud/claude-sonnet-5-5",
+      "provider": "anthropic_google_cloud",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1000000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.000002",
+        "output_cost_per_token": "0.00001",
+        "litellm_provider": "anthropic_google_cloud",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+      }
+    },
+    {
+      "name": "anthropic_google_cloud/claude-sonnet-5",
+      "provider": "anthropic_google_cloud",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1000000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.000002",
+        "output_cost_per_token": "0.00001",
+        "litellm_provider": "anthropic_google_cloud",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+      }
+    },
+    {
+      "name": "anthropic_google_cloud/claude-sonnet-4-6",
+      "provider": "anthropic_google_cloud",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1000000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.000003",
+        "output_cost_per_token": "0.000015",
+        "litellm_provider": "anthropic_google_cloud",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+      }
+    },
+    {
+      "name": "anthropic_google_cloud/claude-haiku-5-5",
+      "provider": "anthropic_google_cloud",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1000000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.0000001",
+        "output_cost_per_token": "0.0000005",
+        "litellm_provider": "anthropic_google_cloud",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+      }
+    },
+    {
+      "name": "anthropic_google_cloud/claude-haiku-4-5-20251001",
+      "provider": "anthropic_google_cloud",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 200000,
+        "max_output_tokens": 64000,
+        "input_cost_per_token": "0.000001",
+        "output_cost_per_token": "0.000005",
+        "litellm_provider": "anthropic_google_cloud",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+      }
+    },
+    {
       "name": "global.zai.glm-5.4",
       "provider": "bedrock_converse",
       "logo": "/placeholder.svg?height=30&width=30",
@@ -83362,8 +83704,8 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 1048576,
         "max_output_tokens": 524288,
-        "input_cost_per_token": "0",
-        "output_cost_per_token": "0",
+        "input_cost_per_token": "0.00000007",
+        "output_cost_per_token": "0.00000035",
         "litellm_provider": "meta",
         "mode": "chat",
         "supports_function_calling": true,
@@ -84162,6 +84504,60 @@ export const aiModels: AIModels = {
         "supports_parallel_function_calling": true,
         "supports_vision": true,
         "source": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/gpt-6-3-astra-is-broadly-available-in-microsoft-foundry/4582566"
+      }
+    },
+    {
+      "name": "baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast",
+      "provider": "baseten",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 262144,
+        "input_cost_per_token": "0.0000006",
+        "output_cost_per_token": "0.0000024",
+        "litellm_provider": "baseten",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://inference.baseten.co/v1/models"
+      }
+    },
+    {
+      "name": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "provider": "together_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 1048576,
+        "input_cost_per_token": "0.00000024",
+        "output_cost_per_token": "0.00000096",
+        "litellm_provider": "together_ai",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://api.together.ai/v1/models"
+      }
+    },
+    {
+      "name": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot",
+      "provider": "together_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 1048576,
+        "input_cost_per_token": "0.00000006",
+        "output_cost_per_token": "0.00000024",
+        "litellm_provider": "together_ai",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://api.together.ai/v1/models"
       }
     }
   ],
@@ -92420,6 +92816,60 @@ export const aiModels: AIModels = {
       }
     },
     {
+      "name": "fal_ai/tripo3d/h3.5/text-to-3d",
+      "provider": "fal_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "fal_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://fal.ai/models/tripo3d/h3.5/text-to-3d"
+      }
+    },
+    {
+      "name": "fal_ai/tripo3d/h3.5/image-to-3d",
+      "provider": "fal_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "fal_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://fal.ai/models/tripo3d/h3.5/image-to-3d"
+      }
+    },
+    {
+      "name": "fal_ai/tripo3d/h3.5/multiview-to-3d",
+      "provider": "fal_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "fal_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://fal.ai/models/tripo3d/h3.5/multiview-to-3d"
+      }
+    },
+    {
       "name": "fal_ai/fal-ai/hunyuan-3d/v3.1/pro/image-to-3d",
       "provider": "fal_ai",
       "logo": "/placeholder.svg?height=30&width=30",
@@ -96076,6 +96526,24 @@ export const aiModels: AIModels = {
     },
     {
       "name": "meta/muse-image-1.0",
+      "provider": "meta",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "meta",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://dev.meta.ai/docs/pricing-rate-limits"
+      }
+    },
+    {
+      "name": "meta/muse-image-2.0",
       "provider": "meta",
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
@@ -102858,6 +103326,42 @@ export const aiModels: AIModels = {
         "supports_parallel_function_calling": false,
         "supports_vision": false,
         "source": "https://fal.ai/models/meta/muse-image/text-to-image"
+      }
+    },
+    {
+      "name": "fal_ai/meta/muse-image-2",
+      "provider": "fal_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "fal_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://fal.ai/models/meta/muse-image-2"
+      }
+    },
+    {
+      "name": "fal_ai/meta/muse-image-2/edit",
+      "provider": "fal_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "fal_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://fal.ai/models/meta/muse-image-2/edit"
       }
     },
     {
