@@ -23112,6 +23112,42 @@ export const aiModels: AIModels = {
       }
     },
     {
+      "name": "crusoe/deepseek-ai/DeepSeek-V4.1-Flash",
+      "provider": "crusoe",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000029",
+        "output_cost_per_token": "0.0000012",
+        "litellm_provider": "crusoe",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://www.crusoe.ai/cloud/pricing"
+      }
+    },
+    {
+      "name": "crusoe/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "provider": "crusoe",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000029",
+        "output_cost_per_token": "0.0000012",
+        "litellm_provider": "crusoe",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://www.crusoe.ai/cloud/pricing"
+      }
+    },
+    {
       "name": "crusoe/google/gemma-3-12b-it",
       "provider": "crusoe",
       "logo": "/placeholder.svg?height=30&width=30",
@@ -23126,6 +23162,24 @@ export const aiModels: AIModels = {
         "supports_function_calling": true,
         "supports_parallel_function_calling": true,
         "supports_vision": true
+      }
+    },
+    {
+      "name": "crusoe/google/gemma-4-31b-it",
+      "provider": "crusoe",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 260079,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000014",
+        "output_cost_per_token": "0.0000004",
+        "litellm_provider": "crusoe",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://www.crusoe.ai/cloud/pricing"
       }
     },
     {
@@ -23163,6 +23217,60 @@ export const aiModels: AIModels = {
       }
     },
     {
+      "name": "crusoe/nvidia/Nemotron-3-Nano-Omni-Reasoning-30B-A3B",
+      "provider": "crusoe",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 262144,
+        "max_output_tokens": 262144,
+        "input_cost_per_token": "0.0000003",
+        "output_cost_per_token": "0.00000183",
+        "litellm_provider": "crusoe",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://www.crusoe.ai/cloud/pricing"
+      }
+    },
+    {
+      "name": "crusoe/nvidia/Nemotron-3.5-Lightning-30B-A3B",
+      "provider": "crusoe",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 262144,
+        "max_output_tokens": 262143,
+        "input_cost_per_token": "0.00000005",
+        "output_cost_per_token": "0.0000002",
+        "litellm_provider": "crusoe",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://www.crusoe.ai/cloud/pricing"
+      }
+    },
+    {
+      "name": "crusoe/nvidia/NVIDIA-Nemotron-3.5-Super-VL",
+      "provider": "crusoe",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 262144,
+        "input_cost_per_token": "0.0000001",
+        "output_cost_per_token": "0.0000004",
+        "litellm_provider": "crusoe",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://www.crusoe.ai/cloud/pricing"
+      }
+    },
+    {
       "name": "crusoe/openai/gpt-oss-120b",
       "provider": "crusoe",
       "logo": "/placeholder.svg?height=30&width=30",
@@ -23170,13 +23278,14 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 131072,
         "max_output_tokens": 131072,
-        "input_cost_per_token": "0.0000008",
-        "output_cost_per_token": "0.0000008",
+        "input_cost_per_token": "0.00000005",
+        "output_cost_per_token": "0.00000025",
         "litellm_provider": "crusoe",
         "mode": "chat",
         "supports_function_calling": true,
         "supports_parallel_function_calling": true,
-        "supports_vision": false
+        "supports_vision": false,
+        "source": "https://www.crusoe.ai/cloud/pricing"
       }
     },
     {
@@ -23194,6 +23303,78 @@ export const aiModels: AIModels = {
         "supports_function_calling": true,
         "supports_parallel_function_calling": true,
         "supports_vision": false
+      }
+    },
+    {
+      "name": "crusoe/Qwen/Qwen3.8-27B",
+      "provider": "crusoe",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 262144,
+        "max_output_tokens": 262144,
+        "input_cost_per_token": "0.00000025",
+        "output_cost_per_token": "0.000002",
+        "litellm_provider": "crusoe",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://www.crusoe.ai/cloud/pricing"
+      }
+    },
+    {
+      "name": "crusoe/zai-org/GLM-5.3",
+      "provider": "crusoe",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 786432,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.0000014",
+        "output_cost_per_token": "0.0000044",
+        "litellm_provider": "crusoe",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://www.crusoe.ai/cloud/pricing"
+      }
+    },
+    {
+      "name": "crusoe/zai-org/GLM-5.3-Flash",
+      "provider": "crusoe",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 1048576,
+        "input_cost_per_token": "0.00000015",
+        "output_cost_per_token": "0.0000005",
+        "litellm_provider": "crusoe",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://www.crusoe.ai/cloud/pricing"
+      }
+    },
+    {
+      "name": "crusoe/zai-org/GLM-5.4",
+      "provider": "crusoe",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.0000014",
+        "output_cost_per_token": "0.0000044",
+        "litellm_provider": "crusoe",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://www.crusoe.ai/cloud/pricing"
       }
     },
     {
@@ -25759,6 +25940,78 @@ export const aiModels: AIModels = {
         "supports_parallel_function_calling": false,
         "supports_vision": true,
         "source": "https://docs.mistral.ai/models/mistral-large-4-0"
+      }
+    },
+    {
+      "name": "mistral/mistral-5-flash",
+      "provider": "mistral",
+      "logo": "/logos/mistral.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 256000,
+        "input_cost_per_token": "0.00000021",
+        "output_cost_per_token": "0.0000006",
+        "litellm_provider": "mistral",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://docs.mistral.ai/models/mistral-5-flash"
+      }
+    },
+    {
+      "name": "mistral/mistral-5-0-flash",
+      "provider": "mistral",
+      "logo": "/logos/mistral.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 256000,
+        "input_cost_per_token": "0.00000021",
+        "output_cost_per_token": "0.0000006",
+        "litellm_provider": "mistral",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://docs.mistral.ai/models/mistral-5-flash"
+      }
+    },
+    {
+      "name": "mistral/mistral-5-nano",
+      "provider": "mistral",
+      "logo": "/logos/mistral.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 256000,
+        "input_cost_per_token": "0.000000105",
+        "output_cost_per_token": "0.0000003",
+        "litellm_provider": "mistral",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://docs.mistral.ai/models/mistral-5-nano"
+      }
+    },
+    {
+      "name": "mistral/mistral-5-0-nano",
+      "provider": "mistral",
+      "logo": "/logos/mistral.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 256000,
+        "input_cost_per_token": "0.000000105",
+        "output_cost_per_token": "0.0000003",
+        "litellm_provider": "mistral",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://docs.mistral.ai/models/mistral-5-nano"
       }
     },
     {
@@ -84262,8 +84515,8 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 1048576,
         "max_output_tokens": 262144,
-        "input_cost_per_token": "0.0000003",
-        "output_cost_per_token": "0.0000012",
+        "input_cost_per_token": "0.00000025",
+        "output_cost_per_token": "0.000001",
         "litellm_provider": "baseten",
         "mode": "chat",
         "supports_function_calling": true,
@@ -84378,6 +84631,24 @@ export const aiModels: AIModels = {
         "supports_parallel_function_calling": false,
         "supports_vision": true,
         "source": "https://api.fireworks.ai/v1/serverless/models?format=nested"
+      }
+    },
+    {
+      "name": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex",
+      "provider": "fireworks_ai",
+      "logo": "/logos/fireworks ai.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 393216,
+        "input_cost_per_token": "0.000000075",
+        "output_cost_per_token": "0.0000003",
+        "litellm_provider": "fireworks_ai",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://docs.fireworks.ai/serverless/pricing.md"
       }
     },
     {
@@ -84514,8 +84785,8 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 1048576,
         "max_output_tokens": 262144,
-        "input_cost_per_token": "0.0000006",
-        "output_cost_per_token": "0.0000024",
+        "input_cost_per_token": "0.0000005",
+        "output_cost_per_token": "0.000002",
         "litellm_provider": "baseten",
         "mode": "chat",
         "supports_function_calling": true,
@@ -84558,6 +84829,24 @@ export const aiModels: AIModels = {
         "supports_parallel_function_calling": false,
         "supports_vision": true,
         "source": "https://api.together.ai/v1/models"
+      }
+    },
+    {
+      "name": "fireworks_ai/accounts/fireworks/models/minimax-m4",
+      "provider": "fireworks_ai",
+      "logo": "/logos/fireworks ai.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 1048576,
+        "input_cost_per_token": "0.0000008",
+        "output_cost_per_token": "0.0000031",
+        "litellm_provider": "fireworks_ai",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://api.fireworks.ai/v1/serverless/models?format=nested"
       }
     }
   ],
