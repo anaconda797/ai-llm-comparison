@@ -85100,6 +85100,24 @@ export const aiModels: AIModels = {
         "supports_vision": true,
         "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
       }
+    },
+    {
+      "name": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-ultrafast",
+      "provider": "fireworks_ai",
+      "logo": "/logos/fireworks ai.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 1048576,
+        "input_cost_per_token": "0.00000015",
+        "output_cost_per_token": "0.0000005",
+        "litellm_provider": "fireworks_ai",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://api.fireworks.ai/v1/serverless/models?format=nested"
+      }
     }
   ],
   "embedding": [
