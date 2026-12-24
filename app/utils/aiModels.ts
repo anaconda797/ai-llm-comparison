@@ -92,6 +92,42 @@ export const aiModels: AIModels = {
       }
     },
     {
+      "name": "abliteration/abliterated-model-large-flash-v2",
+      "provider": "abliteration",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 262144,
+        "input_cost_per_token": "0.000001",
+        "output_cost_per_token": "0.000002",
+        "litellm_provider": "abliteration",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://docs.abliteration.ai/pricing"
+      }
+    },
+    {
+      "name": "abliteration/arlen-1",
+      "provider": "abliteration",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 1048576,
+        "input_cost_per_token": "0.000003",
+        "output_cost_per_token": "0.00001",
+        "litellm_provider": "abliteration",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://docs.abliteration.ai/pricing"
+      }
+    },
+    {
       "name": "abliteration/abliterated-model-large-flash",
       "provider": "abliteration",
       "logo": "/placeholder.svg?height=30&width=30",
@@ -10505,9 +10541,9 @@ export const aiModels: AIModels = {
       "sample_spec": {
         "max_tokens": null,
         "max_input_tokens": 1048576,
-        "max_output_tokens": 1048576,
-        "input_cost_per_token": "0.00000001",
-        "output_cost_per_token": "0.0000012",
+        "max_output_tokens": 393216,
+        "input_cost_per_token": "0.000000325",
+        "output_cost_per_token": "0.0000013",
         "litellm_provider": "coralbricks",
         "mode": "chat",
         "supports_function_calling": true,
@@ -10523,9 +10559,9 @@ export const aiModels: AIModels = {
       "sample_spec": {
         "max_tokens": null,
         "max_input_tokens": 1048576,
-        "max_output_tokens": 1048576,
-        "input_cost_per_token": "0.00000001",
-        "output_cost_per_token": "0.0000012",
+        "max_output_tokens": 393216,
+        "input_cost_per_token": "0.000000325",
+        "output_cost_per_token": "0.0000013",
         "litellm_provider": "coralbricks",
         "mode": "chat",
         "supports_function_calling": true,
@@ -10541,9 +10577,9 @@ export const aiModels: AIModels = {
       "sample_spec": {
         "max_tokens": null,
         "max_input_tokens": 1048576,
-        "max_output_tokens": 1048576,
-        "input_cost_per_token": "0.00000001",
-        "output_cost_per_token": "0.0000012",
+        "max_output_tokens": 393216,
+        "input_cost_per_token": "0.00000019",
+        "output_cost_per_token": "0.0000006",
         "litellm_provider": "coralbricks",
         "mode": "chat",
         "supports_function_calling": true,
@@ -23096,6 +23132,474 @@ export const aiModels: AIModels = {
       }
     },
     {
+      "name": "coreweave/MiniMaxAI/MiniMax-M3",
+      "provider": "coreweave",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 262144,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000023",
+        "output_cost_per_token": "0.00000096",
+        "litellm_provider": "coreweave",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
+      }
+    },
+    {
+      "name": "coreweave/Qwen/Qwen3.6-35B-A3B",
+      "provider": "coreweave",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 262144,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.0000001",
+        "output_cost_per_token": "0.00000089",
+        "litellm_provider": "coreweave",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
+      }
+    },
+    {
+      "name": "coreweave/Qwen/Qwen3.8-27B",
+      "provider": "coreweave",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 262144,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.0000002",
+        "output_cost_per_token": "0.00000125",
+        "litellm_provider": "coreweave",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
+      }
+    },
+    {
+      "name": "coreweave/Qwen/Qwen4-35B-A3B",
+      "provider": "coreweave",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000006",
+        "output_cost_per_token": "0.00000036",
+        "litellm_provider": "coreweave",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": true,
+        "supports_vision": true,
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
+      }
+    },
+    {
+      "name": "coreweave/deepseek-ai/DeepSeek-V3.1",
+      "provider": "coreweave",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 161000,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.0000005",
+        "output_cost_per_token": "0.0000015",
+        "litellm_provider": "coreweave",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
+      }
+    },
+    {
+      "name": "coreweave/deepseek-ai/DeepSeek-V4-Flash-0731",
+      "provider": "coreweave",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 262144,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000006",
+        "output_cost_per_token": "0.00000018",
+        "litellm_provider": "coreweave",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
+      }
+    },
+    {
+      "name": "coreweave/deepseek-ai/DeepSeek-V4-Pro-0813",
+      "provider": "coreweave",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000127",
+        "output_cost_per_token": "0.00000396",
+        "litellm_provider": "coreweave",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
+      }
+    },
+    {
+      "name": "coreweave/deepseek-ai/DeepSeek-V4.1-Flash",
+      "provider": "coreweave",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000013",
+        "output_cost_per_token": "0.00000059",
+        "litellm_provider": "coreweave",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
+      }
+    },
+    {
+      "name": "coreweave/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "provider": "coreweave",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.0000003",
+        "output_cost_per_token": "0.0000006",
+        "litellm_provider": "coreweave",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
+      }
+    },
+    {
+      "name": "coreweave/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "provider": "coreweave",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000015",
+        "output_cost_per_token": "0.0000006",
+        "litellm_provider": "coreweave",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": true,
+        "supports_vision": true,
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
+      }
+    },
+    {
+      "name": "coreweave/google/gemma-4-26B-A4B-it",
+      "provider": "coreweave",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 262144,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.0000001",
+        "output_cost_per_token": "0.0000003",
+        "litellm_provider": "coreweave",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
+      }
+    },
+    {
+      "name": "coreweave/google/gemma-4-31B-it",
+      "provider": "coreweave",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 262144,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.0000001",
+        "output_cost_per_token": "0.00000034",
+        "litellm_provider": "coreweave",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
+      }
+    },
+    {
+      "name": "coreweave/ibm-granite/granite-4.2-8b",
+      "provider": "coreweave",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 131072,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000006",
+        "output_cost_per_token": "0.00000015",
+        "litellm_provider": "coreweave",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
+      }
+    },
+    {
+      "name": "coreweave/meta-llama/Llama-3.1-8B-Instruct",
+      "provider": "coreweave",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 131072,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000022",
+        "output_cost_per_token": "0.00000022",
+        "litellm_provider": "coreweave",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
+      }
+    },
+    {
+      "name": "coreweave/meta-llama/Llama-3.3-70B-Instruct",
+      "provider": "coreweave",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 128000,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000071",
+        "output_cost_per_token": "0.00000071",
+        "litellm_provider": "coreweave",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
+      }
+    },
+    {
+      "name": "coreweave/moonshotai/Kimi-K2.6",
+      "provider": "coreweave",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 262144,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000065",
+        "output_cost_per_token": "0.00000341",
+        "litellm_provider": "coreweave",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
+      }
+    },
+    {
+      "name": "coreweave/moonshotai/Kimi-K2.7-Code",
+      "provider": "coreweave",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 262144,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.0000006",
+        "output_cost_per_token": "0.000003",
+        "litellm_provider": "coreweave",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
+      }
+    },
+    {
+      "name": "coreweave/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B",
+      "provider": "coreweave",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 262144,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.0000005",
+        "output_cost_per_token": "0.00000215",
+        "litellm_provider": "coreweave",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
+      }
+    },
+    {
+      "name": "coreweave/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B",
+      "provider": "coreweave",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 262144,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000005",
+        "output_cost_per_token": "0.00000016",
+        "litellm_provider": "coreweave",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
+      }
+    },
+    {
+      "name": "coreweave/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B",
+      "provider": "coreweave",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000015",
+        "output_cost_per_token": "0.00000047",
+        "litellm_provider": "coreweave",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
+      }
+    },
+    {
+      "name": "coreweave/openai/gpt-oss-120b",
+      "provider": "coreweave",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 131072,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000003",
+        "output_cost_per_token": "0.00000017",
+        "litellm_provider": "coreweave",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
+      }
+    },
+    {
+      "name": "coreweave/openai/gpt-oss-20b",
+      "provider": "coreweave",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 131072,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000003",
+        "output_cost_per_token": "0.00000013",
+        "litellm_provider": "coreweave",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
+      }
+    },
+    {
+      "name": "coreweave/reflection/Beam-1.0-501B-A23B",
+      "provider": "coreweave",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000026",
+        "output_cost_per_token": "0.000001",
+        "litellm_provider": "coreweave",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
+      }
+    },
+    {
+      "name": "coreweave/zai-org/GLM-5.2",
+      "provider": "coreweave",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000062",
+        "output_cost_per_token": "0.00000242",
+        "litellm_provider": "coreweave",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
+      }
+    },
+    {
+      "name": "coreweave/zai-org/GLM-5.3",
+      "provider": "coreweave",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000075",
+        "output_cost_per_token": "0.000003",
+        "litellm_provider": "coreweave",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
+      }
+    },
+    {
+      "name": "coreweave/zai-org/GLM-5.3-Flash",
+      "provider": "coreweave",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000012",
+        "output_cost_per_token": "0.00000038",
+        "litellm_provider": "coreweave",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
+      }
+    },
+    {
       "name": "crusoe/deepseek-ai/DeepSeek-R1-0528",
       "provider": "crusoe",
       "logo": "/placeholder.svg?height=30&width=30",
@@ -29120,6 +29624,150 @@ export const aiModels: AIModels = {
       }
     },
     {
+      "name": "ollama/deepseek-v4-pro",
+      "provider": "ollama",
+      "logo": "/logos/ollama.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000132",
+        "output_cost_per_token": "0.00000396",
+        "litellm_provider": "ollama",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://ollama.com/library/deepseek-v4-pro"
+      }
+    },
+    {
+      "name": "ollama/deepseek-v4-pro:cloud",
+      "provider": "ollama",
+      "logo": "/logos/ollama.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000132",
+        "output_cost_per_token": "0.00000396",
+        "litellm_provider": "ollama",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://ollama.com/library/deepseek-v4-pro"
+      }
+    },
+    {
+      "name": "ollama/deepseek-v4.1-flash",
+      "provider": "ollama",
+      "logo": "/logos/ollama.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.0000003",
+        "output_cost_per_token": "0.0000012",
+        "litellm_provider": "ollama",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://ollama.com/library/deepseek-v4.1-flash"
+      }
+    },
+    {
+      "name": "ollama/deepseek-v4.1-flash:cloud",
+      "provider": "ollama",
+      "logo": "/logos/ollama.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.0000003",
+        "output_cost_per_token": "0.0000012",
+        "litellm_provider": "ollama",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://ollama.com/library/deepseek-v4.1-flash"
+      }
+    },
+    {
+      "name": "ollama/glm-5.3-flash",
+      "provider": "ollama",
+      "logo": "/logos/ollama.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000015",
+        "output_cost_per_token": "0.0000005",
+        "litellm_provider": "ollama",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://ollama.com/library/glm-5.3-flash"
+      }
+    },
+    {
+      "name": "ollama/glm-5.3-flash:cloud",
+      "provider": "ollama",
+      "logo": "/logos/ollama.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000015",
+        "output_cost_per_token": "0.0000005",
+        "litellm_provider": "ollama",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://ollama.com/library/glm-5.3-flash"
+      }
+    },
+    {
+      "name": "ollama/glm-5.4",
+      "provider": "ollama",
+      "logo": "/logos/ollama.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.0000014",
+        "output_cost_per_token": "0.0000044",
+        "litellm_provider": "ollama",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://ollama.com/library/glm-5.4"
+      }
+    },
+    {
+      "name": "ollama/glm-5.4:cloud",
+      "provider": "ollama",
+      "logo": "/logos/ollama.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.0000014",
+        "output_cost_per_token": "0.0000044",
+        "litellm_provider": "ollama",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://ollama.com/library/glm-5.4"
+      }
+    },
+    {
       "name": "ollama/gpt-oss:120b-cloud",
       "provider": "ollama",
       "logo": "/logos/ollama.svg",
@@ -29168,6 +29816,42 @@ export const aiModels: AIModels = {
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": false
+      }
+    },
+    {
+      "name": "ollama/kimi-k3.1-pro",
+      "provider": "ollama",
+      "logo": "/logos/ollama.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.000002",
+        "output_cost_per_token": "0.00001",
+        "litellm_provider": "ollama",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://ollama.com/library/kimi-k3.1-pro"
+      }
+    },
+    {
+      "name": "ollama/kimi-k3.1-pro:cloud",
+      "provider": "ollama",
+      "logo": "/logos/ollama.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.000002",
+        "output_cost_per_token": "0.00001",
+        "litellm_provider": "ollama",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://ollama.com/library/kimi-k3.1-pro"
       }
     },
     {
@@ -29406,6 +30090,186 @@ export const aiModels: AIModels = {
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": false
+      }
+    },
+    {
+      "name": "ollama_chat/deepseek-v4-pro",
+      "provider": "ollama_chat",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000132",
+        "output_cost_per_token": "0.00000396",
+        "litellm_provider": "ollama_chat",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://ollama.com/library/deepseek-v4-pro"
+      }
+    },
+    {
+      "name": "ollama_chat/deepseek-v4-pro:cloud",
+      "provider": "ollama_chat",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000132",
+        "output_cost_per_token": "0.00000396",
+        "litellm_provider": "ollama_chat",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://ollama.com/library/deepseek-v4-pro"
+      }
+    },
+    {
+      "name": "ollama_chat/deepseek-v4.1-flash",
+      "provider": "ollama_chat",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.0000003",
+        "output_cost_per_token": "0.0000012",
+        "litellm_provider": "ollama_chat",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://ollama.com/library/deepseek-v4.1-flash"
+      }
+    },
+    {
+      "name": "ollama_chat/deepseek-v4.1-flash:cloud",
+      "provider": "ollama_chat",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.0000003",
+        "output_cost_per_token": "0.0000012",
+        "litellm_provider": "ollama_chat",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://ollama.com/library/deepseek-v4.1-flash"
+      }
+    },
+    {
+      "name": "ollama_chat/glm-5.3-flash",
+      "provider": "ollama_chat",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000015",
+        "output_cost_per_token": "0.0000005",
+        "litellm_provider": "ollama_chat",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://ollama.com/library/glm-5.3-flash"
+      }
+    },
+    {
+      "name": "ollama_chat/glm-5.3-flash:cloud",
+      "provider": "ollama_chat",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000015",
+        "output_cost_per_token": "0.0000005",
+        "litellm_provider": "ollama_chat",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://ollama.com/library/glm-5.3-flash"
+      }
+    },
+    {
+      "name": "ollama_chat/glm-5.4",
+      "provider": "ollama_chat",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.0000014",
+        "output_cost_per_token": "0.0000044",
+        "litellm_provider": "ollama_chat",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://ollama.com/library/glm-5.4"
+      }
+    },
+    {
+      "name": "ollama_chat/glm-5.4:cloud",
+      "provider": "ollama_chat",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": "0.0000014",
+        "output_cost_per_token": "0.0000044",
+        "litellm_provider": "ollama_chat",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://ollama.com/library/glm-5.4"
+      }
+    },
+    {
+      "name": "ollama_chat/kimi-k3.1-pro",
+      "provider": "ollama_chat",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.000002",
+        "output_cost_per_token": "0.00001",
+        "litellm_provider": "ollama_chat",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://ollama.com/library/kimi-k3.1-pro"
+      }
+    },
+    {
+      "name": "ollama_chat/kimi-k3.1-pro:cloud",
+      "provider": "ollama_chat",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.000002",
+        "output_cost_per_token": "0.00001",
+        "litellm_provider": "ollama_chat",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://ollama.com/library/kimi-k3.1-pro"
       }
     },
     {
@@ -37778,7 +38642,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 131000,
+        "max_input_tokens": 131072,
         "max_output_tokens": 131072,
         "input_cost_per_token": "0.00000003",
         "output_cost_per_token": "0.00000017",
@@ -37787,7 +38651,7 @@ export const aiModels: AIModels = {
         "supports_function_calling": false,
         "supports_parallel_function_calling": false,
         "supports_vision": false,
-        "source": "https://wandb.ai/site/pricing/tokens/"
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
       }
     },
     {
@@ -37796,7 +38660,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 131000,
+        "max_input_tokens": 131072,
         "max_output_tokens": 131072,
         "input_cost_per_token": "0.00000003",
         "output_cost_per_token": "0.00000013",
@@ -37805,7 +38669,7 @@ export const aiModels: AIModels = {
         "supports_function_calling": false,
         "supports_parallel_function_calling": false,
         "supports_vision": false,
-        "source": "https://wandb.ai/site/pricing/tokens/"
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
       }
     },
     {
@@ -37832,7 +38696,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 128000,
+        "max_input_tokens": 131072,
         "max_output_tokens": 128000,
         "input_cost_per_token": "0.00000022",
         "output_cost_per_token": "0.00000022",
@@ -37841,7 +38705,7 @@ export const aiModels: AIModels = {
         "supports_function_calling": false,
         "supports_parallel_function_calling": false,
         "supports_vision": false,
-        "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
       }
     },
     {
@@ -37850,7 +38714,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 128000,
+        "max_input_tokens": 161000,
         "max_output_tokens": 128000,
         "input_cost_per_token": "0.0000005",
         "output_cost_per_token": "0.0000015",
@@ -37859,7 +38723,7 @@ export const aiModels: AIModels = {
         "supports_function_calling": false,
         "supports_parallel_function_calling": false,
         "supports_vision": false,
-        "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
       }
     },
     {
@@ -37877,7 +38741,7 @@ export const aiModels: AIModels = {
         "supports_function_calling": false,
         "supports_parallel_function_calling": false,
         "supports_vision": false,
-        "source": "https://wandb.ai/site/pricing/tokens/"
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
       }
     },
     {
@@ -49348,16 +50212,16 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 262000,
+        "max_input_tokens": 262144,
         "max_output_tokens": 262144,
-        "input_cost_per_token": "0.00000013",
-        "output_cost_per_token": "0.00000027",
+        "input_cost_per_token": "0.00000006",
+        "output_cost_per_token": "0.00000018",
         "litellm_provider": "wandb",
         "mode": "chat",
         "supports_function_calling": false,
         "supports_parallel_function_calling": false,
         "supports_vision": false,
-        "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
       }
     },
     {
@@ -49384,7 +50248,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 262000,
+        "max_input_tokens": 262144,
         "max_output_tokens": 262144,
         "input_cost_per_token": "0.0000001",
         "output_cost_per_token": "0.00000034",
@@ -49393,7 +50257,7 @@ export const aiModels: AIModels = {
         "supports_function_calling": false,
         "supports_parallel_function_calling": false,
         "supports_vision": true,
-        "source": "https://wandb.ai/site/pricing/tokens/"
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
       }
     },
     {
@@ -49456,7 +50320,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 262000,
+        "max_input_tokens": 262144,
         "max_output_tokens": 262144,
         "input_cost_per_token": "0.00000023",
         "output_cost_per_token": "0.00000096",
@@ -49465,7 +50329,7 @@ export const aiModels: AIModels = {
         "supports_function_calling": false,
         "supports_parallel_function_calling": false,
         "supports_vision": true,
-        "source": "https://wandb.ai/site/pricing/tokens/"
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
       }
     },
     {
@@ -49474,7 +50338,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 262000,
+        "max_input_tokens": 262144,
         "max_output_tokens": 262144,
         "input_cost_per_token": "0.0000006",
         "output_cost_per_token": "0.000003",
@@ -49483,7 +50347,7 @@ export const aiModels: AIModels = {
         "supports_function_calling": false,
         "supports_parallel_function_calling": false,
         "supports_vision": true,
-        "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
       }
     },
     {
@@ -49492,7 +50356,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 262000,
+        "max_input_tokens": 262144,
         "max_output_tokens": 262144,
         "input_cost_per_token": "0.00000065",
         "output_cost_per_token": "0.00000341",
@@ -49501,7 +50365,7 @@ export const aiModels: AIModels = {
         "supports_function_calling": false,
         "supports_parallel_function_calling": false,
         "supports_vision": true,
-        "source": "https://wandb.ai/site/pricing/tokens/"
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
       }
     },
     {
@@ -49510,16 +50374,16 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 262000,
+        "max_input_tokens": 262144,
         "max_output_tokens": 262144,
-        "input_cost_per_token": "0.00000007",
-        "output_cost_per_token": "0.0000002",
+        "input_cost_per_token": "0.00000005",
+        "output_cost_per_token": "0.00000016",
         "litellm_provider": "wandb",
         "mode": "chat",
         "supports_function_calling": false,
         "supports_parallel_function_calling": false,
         "supports_vision": false,
-        "source": "https://wandb.ai/site/pricing/tokens/"
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
       }
     },
     {
@@ -49528,7 +50392,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 262000,
+        "max_input_tokens": 262144,
         "max_output_tokens": 262144,
         "input_cost_per_token": "0.0000005",
         "output_cost_per_token": "0.00000215",
@@ -49537,7 +50401,7 @@ export const aiModels: AIModels = {
         "supports_function_calling": false,
         "supports_parallel_function_calling": false,
         "supports_vision": false,
-        "source": "https://wandb.ai/site/pricing/tokens/"
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
       }
     },
     {
@@ -49564,16 +50428,16 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 262000,
+        "max_input_tokens": 262144,
         "max_output_tokens": 262144,
-        "input_cost_per_token": "0.0000004",
-        "output_cost_per_token": "0.000003",
+        "input_cost_per_token": "0.0000002",
+        "output_cost_per_token": "0.00000125",
         "litellm_provider": "wandb",
         "mode": "chat",
         "supports_function_calling": false,
         "supports_parallel_function_calling": false,
         "supports_vision": true,
-        "source": "https://wandb.ai/site/pricing/tokens/"
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
       }
     },
     {
@@ -49582,7 +50446,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 262000,
+        "max_input_tokens": 262144,
         "max_output_tokens": 262144,
         "input_cost_per_token": "0.0000001",
         "output_cost_per_token": "0.00000089",
@@ -49591,7 +50455,7 @@ export const aiModels: AIModels = {
         "supports_function_calling": false,
         "supports_parallel_function_calling": false,
         "supports_vision": true,
-        "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
       }
     },
     {
@@ -49654,16 +50518,16 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 1049000,
+        "max_input_tokens": 1048576,
         "max_output_tokens": null,
-        "input_cost_per_token": "0.00000131",
+        "input_cost_per_token": "0.00000127",
         "output_cost_per_token": "0.00000396",
         "litellm_provider": "wandb",
         "mode": "chat",
         "supports_function_calling": false,
         "supports_parallel_function_calling": false,
         "supports_vision": false,
-        "source": "https://wandb.ai/site/pricing/tokens/"
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
       }
     },
     {
@@ -49672,7 +50536,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 131000,
+        "max_input_tokens": 131072,
         "max_output_tokens": null,
         "input_cost_per_token": "0.00000006",
         "output_cost_per_token": "0.00000015",
@@ -49681,7 +50545,7 @@ export const aiModels: AIModels = {
         "supports_function_calling": false,
         "supports_parallel_function_calling": false,
         "supports_vision": false,
-        "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
       }
     },
     {
@@ -49690,7 +50554,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 262000,
+        "max_input_tokens": 1048576,
         "max_output_tokens": 262144,
         "input_cost_per_token": "0.00000062",
         "output_cost_per_token": "0.00000242",
@@ -49699,7 +50563,7 @@ export const aiModels: AIModels = {
         "supports_function_calling": false,
         "supports_parallel_function_calling": false,
         "supports_vision": false,
-        "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
       }
     },
     {
@@ -56774,7 +57638,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 1049000,
+        "max_input_tokens": 1048576,
         "max_output_tokens": 1048576,
         "input_cost_per_token": "0.00000013",
         "output_cost_per_token": "0.00000059",
@@ -56783,7 +57647,7 @@ export const aiModels: AIModels = {
         "supports_function_calling": false,
         "supports_parallel_function_calling": false,
         "supports_vision": true,
-        "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
       }
     },
     {
@@ -56792,7 +57656,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 262000,
+        "max_input_tokens": 262144,
         "max_output_tokens": 262144,
         "input_cost_per_token": "0.0000001",
         "output_cost_per_token": "0.0000003",
@@ -56801,7 +57665,7 @@ export const aiModels: AIModels = {
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": true,
-        "source": "https://wandb.ai/site/pricing/tokens/"
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
       }
     },
     {
@@ -56810,7 +57674,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 1049000,
+        "max_input_tokens": 1048576,
         "max_output_tokens": null,
         "input_cost_per_token": "0.00000012",
         "output_cost_per_token": "0.00000038",
@@ -56819,7 +57683,7 @@ export const aiModels: AIModels = {
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": true,
-        "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
       }
     },
     {
@@ -60152,7 +61016,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 1049000,
+        "max_input_tokens": 1048576,
         "max_output_tokens": 943718,
         "input_cost_per_token": "0.00000015",
         "output_cost_per_token": "0.00000047",
@@ -60161,7 +61025,7 @@ export const aiModels: AIModels = {
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": true,
-        "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
       }
     },
     {
@@ -60440,16 +61304,16 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 1049000,
+        "max_input_tokens": 1048576,
         "max_output_tokens": null,
-        "input_cost_per_token": "0.0000003",
+        "input_cost_per_token": "0.00000026",
         "output_cost_per_token": "0.000001",
         "litellm_provider": "wandb",
         "mode": "chat",
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": false,
-        "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
       }
     },
     {
@@ -60458,7 +61322,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 1049000,
+        "max_input_tokens": 1048576,
         "max_output_tokens": null,
         "input_cost_per_token": "0.00000075",
         "output_cost_per_token": "0.000003",
@@ -60467,7 +61331,7 @@ export const aiModels: AIModels = {
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": false,
-        "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
       }
     },
     {
@@ -61062,6 +61926,132 @@ export const aiModels: AIModels = {
         "supports_parallel_function_calling": false,
         "supports_vision": true,
         "source": "https://developers.openai.com/api/docs/models/gpt-6.1-terra"
+      }
+    },
+    {
+      "name": "oathbreaker/oathbreaker-glm-5.3",
+      "provider": "oathbreaker",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 32768,
+        "input_cost_per_token": "0.000003",
+        "output_cost_per_token": "0.000004",
+        "litellm_provider": "oathbreaker",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://oathbreaker.ai/docs"
+      }
+    },
+    {
+      "name": "oathbreaker/oathbreaker-glm-5.3-flash",
+      "provider": "oathbreaker",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 32768,
+        "input_cost_per_token": "0.0000004",
+        "output_cost_per_token": "0.0000012",
+        "litellm_provider": "oathbreaker",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://oathbreaker.ai/models/glm-5-3-flash-abliterated"
+      }
+    },
+    {
+      "name": "oathbreaker/oathbreaker-deepseek-v4.1-flash",
+      "provider": "oathbreaker",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 524288,
+        "max_output_tokens": 32768,
+        "input_cost_per_token": "0.0000004",
+        "output_cost_per_token": "0.0000012",
+        "litellm_provider": "oathbreaker",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://oathbreaker.ai/models/deepseek-v4-1-flash-abliterated"
+      }
+    },
+    {
+      "name": "oathbreaker/oathbreaker-deepseek-v4.1-flash-1214",
+      "provider": "oathbreaker",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 524288,
+        "max_output_tokens": 32768,
+        "input_cost_per_token": "0.0000004",
+        "output_cost_per_token": "0.0000012",
+        "litellm_provider": "oathbreaker",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://oathbreaker.ai/models/deepseek-v4-1-flash-1214-abliterated"
+      }
+    },
+    {
+      "name": "oathbreaker/oathbreaker-deepseek-v4.1-flash-fast",
+      "provider": "oathbreaker",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 524288,
+        "max_output_tokens": 32768,
+        "input_cost_per_token": "0.0000005",
+        "output_cost_per_token": "0.0000015",
+        "litellm_provider": "oathbreaker",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://oathbreaker.ai/docs"
+      }
+    },
+    {
+      "name": "oathbreaker/oathbreaker-kimi-k3.1-pro",
+      "provider": "oathbreaker",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 524288,
+        "max_output_tokens": 24576,
+        "input_cost_per_token": "0.0000045",
+        "output_cost_per_token": "0.000007",
+        "litellm_provider": "oathbreaker",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://oathbreaker.ai/models/kimi-k3-1-pro-abliterated"
+      }
+    },
+    {
+      "name": "oathbreaker/oathbreaker-qwen4-35b-a3b",
+      "provider": "oathbreaker",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 524288,
+        "max_output_tokens": 24576,
+        "input_cost_per_token": "0.00000016",
+        "output_cost_per_token": "0.00000048",
+        "litellm_provider": "oathbreaker",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://oathbreaker.ai/models/qwen4-35b-a3b-abliterated"
       }
     },
     {
@@ -63171,7 +64161,7 @@ export const aiModels: AIModels = {
         "output_cost_per_token": "0.0000005",
         "litellm_provider": "fireworks_ai",
         "mode": "chat",
-        "supports_function_calling": false,
+        "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": true,
         "source": "https://docs.fireworks.ai/serverless/pricing.md"
@@ -67755,16 +68745,16 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 1049000,
+        "max_input_tokens": 1048576,
         "max_output_tokens": 1048576,
         "input_cost_per_token": "0.0000003",
-        "output_cost_per_token": "0.0000012",
+        "output_cost_per_token": "0.0000006",
         "litellm_provider": "wandb",
         "mode": "chat",
         "supports_function_calling": false,
         "supports_parallel_function_calling": false,
         "supports_vision": true,
-        "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+        "source": "https://trace.wandb.ai/inference/modelsdev/models"
       }
     },
     {
@@ -82983,7 +83973,7 @@ export const aiModels: AIModels = {
       "logo": "/logos/fireworks ai.svg",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 262144,
+        "max_input_tokens": 1048576,
         "max_output_tokens": null,
         "input_cost_per_token": "0.0000015",
         "output_cost_per_token": "0.0000045",
@@ -84405,7 +85395,7 @@ export const aiModels: AIModels = {
       "logo": "/logos/fireworks ai.svg",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 262144,
+        "max_input_tokens": 1048576,
         "max_output_tokens": null,
         "input_cost_per_token": "0.00000075",
         "output_cost_per_token": "0.00000225",
@@ -84786,13 +85776,13 @@ export const aiModels: AIModels = {
         "max_input_tokens": 1048576,
         "max_output_tokens": 393216,
         "input_cost_per_token": "0.000000075",
-        "output_cost_per_token": "0.0000003",
+        "output_cost_per_token": "0.0000006",
         "litellm_provider": "fireworks_ai",
         "mode": "chat",
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": true,
-        "source": "https://docs.fireworks.ai/serverless/pricing.md"
+        "source": "https://api.fireworks.ai/v1/serverless/models?format=nested"
       }
     },
     {
@@ -85110,7 +86100,7 @@ export const aiModels: AIModels = {
         "max_input_tokens": 1048576,
         "max_output_tokens": 393216,
         "input_cost_per_token": "0.0000000375",
-        "output_cost_per_token": "0.00000015",
+        "output_cost_per_token": "0.0000003",
         "litellm_provider": "fireworks_ai",
         "mode": "chat",
         "supports_function_calling": true,
@@ -85197,7 +86187,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 1049000,
+        "max_input_tokens": 1048576,
         "max_output_tokens": 1048576,
         "input_cost_per_token": "0.00000015",
         "output_cost_per_token": "0.0000006",
@@ -85239,7 +86229,7 @@ export const aiModels: AIModels = {
         "output_cost_per_token": "0.0000005",
         "litellm_provider": "fireworks_ai",
         "mode": "chat",
-        "supports_function_calling": false,
+        "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": true,
         "source": "https://docs.fireworks.ai/serverless/pricing.md"
@@ -85765,6 +86755,24 @@ export const aiModels: AIModels = {
         "supports_parallel_function_calling": false,
         "supports_vision": true,
         "source": "https://docs.mistral.ai/resources/release-notes/2026-12-22-deepseek-v4-1-flash-1214-release"
+      }
+    },
+    {
+      "name": "vertex_ai/gemini-helium-cyber-permissive",
+      "provider": "vertex_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 1048576,
+        "input_cost_per_token": "0.0000015",
+        "output_cost_per_token": "0.0000075",
+        "litellm_provider": "vertex_ai",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": true,
+        "supports_vision": true,
+        "source": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium"
       }
     }
   ],
@@ -109249,6 +110257,150 @@ export const aiModels: AIModels = {
         "supports_parallel_function_calling": false,
         "supports_vision": false,
         "source": "https://fal.ai/models/ideogram/v4.6/layerize"
+      }
+    },
+    {
+      "name": "fal_ai/comfy-org/tatami/image-to-material",
+      "provider": "fal_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "fal_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://fal.ai/models/comfy-org/tatami/image-to-material"
+      }
+    },
+    {
+      "name": "fal_ai/meshy/v7.5/text-to-3d",
+      "provider": "fal_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "fal_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://fal.ai/models/meshy/v7.5/text-to-3d"
+      }
+    },
+    {
+      "name": "fal_ai/meshy/v7.5/image-to-3d",
+      "provider": "fal_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "fal_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://fal.ai/models/meshy/v7.5/image-to-3d"
+      }
+    },
+    {
+      "name": "fal_ai/meshy/v7.5/multi-image-to-3d",
+      "provider": "fal_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "fal_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://fal.ai/models/meshy/v7.5/multi-image-to-3d"
+      }
+    },
+    {
+      "name": "fal_ai/meshy/t3-preview/text-to-3d",
+      "provider": "fal_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "fal_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://fal.ai/models/meshy/t3-preview/text-to-3d"
+      }
+    },
+    {
+      "name": "fal_ai/meshy/t3-preview/image-to-3d",
+      "provider": "fal_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "fal_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://fal.ai/models/meshy/t3-preview/image-to-3d"
+      }
+    },
+    {
+      "name": "fal_ai/bytedance/seed3d/v3",
+      "provider": "fal_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "fal_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://fal.ai/models/bytedance/seed3d/v3"
+      }
+    },
+    {
+      "name": "fal_ai/bytedance/seed3d/v3/texture",
+      "provider": "fal_ai",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "fal_ai",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://fal.ai/models/bytedance/seed3d/v3/texture"
       }
     }
   ],
