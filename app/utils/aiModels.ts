@@ -45977,14 +45977,14 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 922000,
         "max_output_tokens": 128000,
-        "input_cost_per_token": "0.0000044",
-        "output_cost_per_token": "0.000022",
+        "input_cost_per_token": "0.0000055",
+        "output_cost_per_token": "0.000033",
         "litellm_provider": "bedrock_converse",
         "mode": "chat",
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": true,
-        "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-56-sol.html"
+        "source": "https://aws.amazon.com/bedrock/pricing/"
       }
     },
     {
@@ -45995,14 +45995,14 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": 922000,
         "max_output_tokens": 128000,
-        "input_cost_per_token": "0.000004",
-        "output_cost_per_token": "0.00002",
+        "input_cost_per_token": "0.000005",
+        "output_cost_per_token": "0.00003",
         "litellm_provider": "bedrock_converse",
         "mode": "chat",
         "supports_function_calling": true,
         "supports_parallel_function_calling": false,
         "supports_vision": true,
-        "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-56-sol.html"
+        "source": "https://aws.amazon.com/bedrock/pricing/"
       }
     },
     {
@@ -84058,6 +84058,24 @@ export const aiModels: AIModels = {
       }
     },
     {
+      "name": "huawei_maas/deepseek-v4.1-flash-1214",
+      "provider": "huawei_maas",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1000000,
+        "max_output_tokens": 384000,
+        "input_cost_per_token": "0.0000003",
+        "output_cost_per_token": "0.0000012",
+        "litellm_provider": "huawei_maas",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://support.huaweicloud.com/intl/en-us/price-maas/price-maas-0002.html"
+      }
+    },
+    {
       "name": "huawei_maas/deepseek-v4.1-flash",
       "provider": "huawei_maas",
       "logo": "/placeholder.svg?height=30&width=30",
@@ -88171,6 +88189,24 @@ export const aiModels: AIModels = {
         "max_output_tokens": 128000,
         "input_cost_per_token": "0.0000014",
         "output_cost_per_token": "0.0000044",
+        "litellm_provider": "fireworks_ai",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://api.fireworks.ai/v1/serverless/models?format=nested"
+      }
+    },
+    {
+      "name": "fireworks_ai/accounts/fireworks/models/hy4p1-flash",
+      "provider": "fireworks_ai",
+      "logo": "/logos/fireworks ai.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 524288,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.00000007",
+        "output_cost_per_token": "0.000000281",
         "litellm_provider": "fireworks_ai",
         "mode": "chat",
         "supports_function_calling": true,
@@ -114437,7 +114473,7 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": null,
         "max_output_tokens": null,
-        "input_cost_per_token": null,
+        "input_cost_per_token": "0.000004",
         "output_cost_per_token": null,
         "litellm_provider": "soniox",
         "mode": "audio_transcription",
@@ -114455,7 +114491,7 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": null,
         "max_output_tokens": null,
-        "input_cost_per_token": null,
+        "input_cost_per_token": "0.000004",
         "output_cost_per_token": null,
         "litellm_provider": "soniox",
         "mode": "audio_transcription",
@@ -114473,7 +114509,7 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": null,
         "max_output_tokens": null,
-        "input_cost_per_token": null,
+        "input_cost_per_token": "0.000004",
         "output_cost_per_token": null,
         "litellm_provider": "soniox",
         "mode": "audio_transcription",
@@ -114491,7 +114527,7 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": null,
         "max_output_tokens": null,
-        "input_cost_per_token": null,
+        "input_cost_per_token": "0.000004",
         "output_cost_per_token": null,
         "litellm_provider": "soniox",
         "mode": "audio_transcription",
@@ -114509,7 +114545,7 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": null,
         "max_output_tokens": null,
-        "input_cost_per_token": null,
+        "input_cost_per_token": "0.000004",
         "output_cost_per_token": null,
         "litellm_provider": "soniox",
         "mode": "audio_transcription",
@@ -114527,7 +114563,7 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": null,
         "max_output_tokens": null,
-        "input_cost_per_token": null,
+        "input_cost_per_token": "0.000004",
         "output_cost_per_token": null,
         "litellm_provider": "soniox",
         "mode": "audio_transcription",
@@ -114545,7 +114581,7 @@ export const aiModels: AIModels = {
         "max_tokens": null,
         "max_input_tokens": null,
         "max_output_tokens": null,
-        "input_cost_per_token": null,
+        "input_cost_per_token": "0.000004",
         "output_cost_per_token": null,
         "litellm_provider": "soniox",
         "mode": "audio_transcription",
