@@ -61862,7 +61862,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 524288,
+        "max_input_tokens": 1048576,
         "max_output_tokens": 32768,
         "input_cost_per_token": "0.0000004",
         "output_cost_per_token": "0.0000012",
@@ -61880,7 +61880,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 524288,
+        "max_input_tokens": 1048576,
         "max_output_tokens": 32768,
         "input_cost_per_token": "0.0000004",
         "output_cost_per_token": "0.0000012",
@@ -61898,7 +61898,7 @@ export const aiModels: AIModels = {
       "logo": "/placeholder.svg?height=30&width=30",
       "sample_spec": {
         "max_tokens": null,
-        "max_input_tokens": 524288,
+        "max_input_tokens": 1048576,
         "max_output_tokens": 32768,
         "input_cost_per_token": "0.0000005",
         "output_cost_per_token": "0.0000015",
@@ -84091,6 +84091,24 @@ export const aiModels: AIModels = {
         "supports_parallel_function_calling": false,
         "supports_vision": true,
         "source": "https://support.huaweicloud.com/intl/en-us/price-maas/price-maas-0002.html"
+      }
+    },
+    {
+      "name": "lyceum/z-ai/glm-5.4",
+      "provider": "lyceum",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 131072,
+        "input_cost_per_token": "0.0000014",
+        "output_cost_per_token": "0.0000044",
+        "litellm_provider": "lyceum",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": true,
+        "supports_vision": true,
+        "source": "https://lyceum.technology/models/"
       }
     },
     {
