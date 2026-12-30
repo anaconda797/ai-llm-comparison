@@ -61947,6 +61947,24 @@ export const aiModels: AIModels = {
       }
     },
     {
+      "name": "oathbreaker/oathbreaker-hy4.1-flash",
+      "provider": "oathbreaker",
+      "logo": "/placeholder.svg?height=30&width=30",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 356882,
+        "max_output_tokens": 32768,
+        "input_cost_per_token": "0.00000016",
+        "output_cost_per_token": "0.00000048",
+        "litellm_provider": "oathbreaker",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://oathbreaker.ai/models/hy4-1-flash-abliterated"
+      }
+    },
+    {
       "name": "refuseless/glm-5.3-abliterated",
       "provider": "refuseless",
       "logo": "/placeholder.svg?height=30&width=30",
@@ -88304,6 +88322,24 @@ export const aiModels: AIModels = {
         "supports_vision": true,
         "source": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models"
       }
+    },
+    {
+      "name": "fireworks_ai/accounts/fireworks/routers/muse-spark-open-ultrafast",
+      "provider": "fireworks_ai",
+      "logo": "/logos/fireworks ai.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": null,
+        "input_cost_per_token": "0.000003125",
+        "output_cost_per_token": "0.000010625",
+        "litellm_provider": "fireworks_ai",
+        "mode": "chat",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": false,
+        "supports_vision": true,
+        "source": "https://api.fireworks.ai/v1/serverless/models?format=nested"
+      }
     }
   ],
   "embedding": [
@@ -112256,6 +112292,60 @@ export const aiModels: AIModels = {
         "supports_parallel_function_calling": false,
         "supports_vision": true,
         "source": "https://fal.ai/models/krea/v2/medium/turbo/image-to-image"
+      }
+    },
+    {
+      "name": "replicate/ideogram-ai/ideogram-v4-turbo",
+      "provider": "replicate",
+      "logo": "/logos/replicate.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "replicate",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://replicate.com/ideogram-ai/ideogram-v4-turbo"
+      }
+    },
+    {
+      "name": "replicate/recraft-ai/recraft-v4-styles",
+      "provider": "replicate",
+      "logo": "/logos/replicate.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "replicate",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://replicate.com/recraft-ai/recraft-v4-styles"
+      }
+    },
+    {
+      "name": "replicate/recraft-ai/recraft-v4-styles-svg",
+      "provider": "replicate",
+      "logo": "/logos/replicate.svg",
+      "sample_spec": {
+        "max_tokens": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_cost_per_token": null,
+        "output_cost_per_token": null,
+        "litellm_provider": "replicate",
+        "mode": "image_generation",
+        "supports_function_calling": false,
+        "supports_parallel_function_calling": false,
+        "supports_vision": false,
+        "source": "https://replicate.com/recraft-ai/recraft-v4-styles-svg"
       }
     }
   ],
